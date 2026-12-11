@@ -10,6 +10,11 @@ Hypothesis Formulator, Verifier and an Adversarial Critic that debates with the 
 The main study uses `gemini-3.5-flash`; all key comparisons were repeated with a second model family,
 OpenAI's open-weight `gpt-oss-120b`, including a pre-registered replication on 100 new bugs.
 
+> **Version note (11 December 2026).** After the advisor's review, one implementation error was corrected
+> (debate round 2, see [Corrections after the advisor's review](#corrections-after-the-advisors-review)) and several
+> extra checks were added (Cells 40-48). All numbers below are the corrected ones and match the final thesis.
+> The original result files are kept unchanged next to the corrected ones.
+
 ## Main findings
 
 1. **Solvable without code.** Without seeing *any* source code (only the failing test's name, its code and the stack
@@ -19,33 +24,43 @@ OpenAI's open-weight `gpt-oss-120b`, including a pre-registered replication on 1
    without such a clue (62% vs 23%), which is consistent with memorization of the public benchmark
    ([`results/clue_analysis.md`](results/clue_analysis.md)). All main experiments therefore use **no-code-filtered
    "hard" bugs** that the model could *not* localize without code.
-2. **Team vs. single agent - the same small, non-significant tendency everywhere.**
-   - Gemini, 51 hard bugs, 3 runs each: team 56.9% vs single agent 52.9% Top-1 (5 vs 1 discordant bugs, exact McNemar p = 0.22).
+2. **Team vs. single agent - the same small, non-significant tendency in both studies.** Top-1 values are means over
+   three runs; the McNemar tests use the majority outcome per bug (localized in at least two of three runs).
+   - Gemini, 51 hard bugs, 3 runs each: team 56.9% before and 55.6% after the debate vs single agent 52.9% Top-1
+     (5 vs 1 discordant bugs, exact McNemar p = 0.219, before the debate; 5 vs 2, p = 0.453, after it).
    - gpt-oss-120b, **100 new hard bugs** (random sample with a fixed seed, drawn before any run, not used in the main
-     study), 3 runs each: team 43.0% vs single agent 39.0% Top-1 (6 vs 3, p = 0.51); the team was ahead in every run.
-   - **No comparison between a team and its own single agent is statistically significant.** With 51 or 100 bugs the
-     exact McNemar test (alpha 0.05, power 80%) can only detect differences of roughly 8-16 points; a 4-point
-     difference would need about 400-800 bugs. The results therefore do not show that the configurations are equal;
-     the confidence intervals only exclude large advantages of the team.
+     study), 3 runs each: team 43.0% before and 41.0% after the debate vs single agent 39.0% Top-1 (6 vs 3, p = 0.508,
+     before the debate; 6 vs 7, p = 1.000, after it). Before the debate the team was ahead in every run.
+   - **No Top-1 or Top-5 difference between a team and its own single agent is statistically significant.** The few
+     p-values below 0.05 in the additional comparisons (for example the replication MRR of the team before the debate
+     against the single agent, Wilcoxon p = 0.033) are uncorrected and exploratory. With 51 or 100 bugs the exact
+     McNemar test (alpha 0.05, power 80%) can only detect differences of roughly 8-16 points; a 4-point difference
+     would need about 400-800 bugs. A non-significant result is not evidence that the configurations are equal.
 3. **The small gain appears to be associated with file selection.** A single agent given *the same files the team
    chose* (SA-sameFiles) reaches most of the team's accuracy: Gemini 56.2% vs team 56.9% Top-1; gpt-oss on the 100 new
    bugs 41.7% vs team 43.0% (single agent alone 39.0%), and the same Top-5 as the team (64.0%). Caveat: not a full
    equal-information control, because the team's orchestrator can also fetch the body of any *named* method from the
    whole project.
 4. **Verification and debate show no measurable benefit** for either model: the debate changes many rankings
-   (up to 235 of 300) with no net effect at Top-1 (e.g. 21 gains, 21 losses). Only 3-9% of the Critic's proposed
-   alternatives are correct, also with a Critic from another model family; the Verifier's model decides how the debate
-   behaves (Gemini rarely changes its answer, gpt-oss changes it easily).
-5. **The model matters far more than the coordination.** All-Gemini team vs all-gpt-oss team on the same 51 bugs:
-   55.6% vs 31.4% Top-1 (16 vs 2 discordant bugs, p = 0.001). A mixed team (Gemini as Trace Interpreter and Critic,
-   gpt-oss in the other roles) lifted the gpt-oss team clearly but did not beat the Gemini single agent.
+   (235 of 300 in the replication) without improving accuracy (19 Top-1 gains, 25 losses there; on the 51 Gemini
+   bugs 0 vs 1 against the team before the debate, p = 1.000). Only 2-9% of the Critic's new alternatives are
+   correct, also with a Critic from another model family; the Verifier's model decides how the debate behaves
+   (Gemini rarely changes its answer, gpt-oss changes it easily).
+5. **Under these conditions the model mattered far more than the coordination.** All-Gemini team vs all-gpt-oss
+   team on the same 51 bugs: 55.6% vs 37.3% Top-1 after the debate (13 vs 3 discordant bugs, p = 0.021) and 56.9% vs
+   33.3% before it, i.e. about 18-24 points, against about four points for the team structure. A mixed team (Gemini
+   as Trace Interpreter and Critic, gpt-oss in the other roles) did better than the gpt-oss team (Top-1 10 vs 5,
+   p = 0.302) but did not beat the Gemini single agent (6 vs 8, p = 0.791).
 6. **Where bugs are lost.** Stage by stage, the team loses bugs mainly between reading the faulty file and naming the
-   faulty method (7-9 bugs) and between the final top-5 list and rank 1; hypotheses, verification and debate each
-   change the number of bugs with a correct candidate by at most three.
+   faulty method (6-9 bugs) and between the final top-5 list and rank 1; hypotheses, verification and debate each
+   change the number of bugs with a correct candidate by at most a few bugs.
 7. **Top-5 partly measures list length.** Gemini returns about 1.5-2.3 methods per answer (Top-3 = Top-5 everywhere),
    gpt-oss about 4. Top-1 is the most meaningful metric in this study.
-8. **When to trust the answer.** If at least 5 of 6 independent runs agree on the same top-1 method, it was correct
-   75% of the time (16% otherwise) - exploratory, 51 bugs.
+8. **When to trust the answer.** If at least 5 of 6 separate runs (3 single-agent + 3 team runs) agreed on the same
+   top-1 method (34 of 51 bugs), it was correct 68% of the time, against 35% otherwise - exploratory, post hoc.
+9. **Cost grows with every stage.** Relative token cost (single agent = 1): team up to the hypotheses 1.82, with
+   verification (MA-coop) 2.23, with the debate (MA-debate) 3.39; SA-sameFiles incl. the team's two file-choice
+   calls 1.45; SA-budget 3.0.
 
 | Configuration | Bugs | Runs | Top-1 | Top-5 | MRR |
 |---|---|---|---|---|---|
@@ -53,21 +68,50 @@ OpenAI's open-weight `gpt-oss-120b`, including a pre-registered replication on 1
 | Gemini SA-budget (rank vote of 3 SA runs) | 51 | 1 | 52.9% | 74.5% | 0.624 |
 | Gemini SA-sameFiles | 51 | 3 | 56.2% | 64.1% | 0.598 |
 | Gemini team, cooperative (MA-coop) | 51 | 3 | 56.9% | 62.1% | 0.593 |
-| Gemini team, with debate (MA-debate) | 51 | 3 | 55.6% | 64.1% | 0.592 |
-| gpt-oss SA / team (coop / debate) | 51 | 1 | 37.3% / 33.3% / 31.4% | 56.9% / 52.9% / 47.1% | 0.445 / 0.410 / 0.386 |
-| Mixed team (coop / debate) | 51 | 1 | 45.1% / 47.1% | 62.7% / 68.6% | 0.525 / 0.559 |
+| Gemini team, with debate (MA-debate) | 51 | 3 | 55.6% | 63.4% | 0.588 |
+| gpt-oss SA / team (coop / debate) | 51 | 1 | 37.3% / 33.3% / 37.3% | 56.9% / 52.9% / 49.0% | 0.445 / 0.410 / 0.431 |
+| Mixed team (coop / debate) | 51 | 1 | 45.1% / 47.1% | 62.7% / 64.7% | 0.525 / 0.528 |
 | gpt-oss SA, 100 new bugs | 100 | 3 | 39.0% | 59.3% | 0.468 |
 | gpt-oss SA-sameFiles, 100 new bugs | 100 | 3 | 41.7% | 64.0% | 0.500 |
-| gpt-oss team coop / debate, 100 new bugs | 100 | 3 | 43.0% / 43.0% | 64.0% / 63.0% | 0.515 / 0.513 |
+| gpt-oss team coop / debate, 100 new bugs | 100 | 3 | 43.0% / 41.0% | 64.0% / 59.3% | 0.515 / 0.480 |
+
+All MA-debate rows use the corrected debate round 2. Top-1 = mean over runs. MRR of Gemini MA-coop is 0.594 when
+duplicate methods are removed from each list first (rule of Tables 4.13 and 4.15 of the thesis); the table above
+scores the lists as returned (Table 4.5).
 
 Full statistics: [`results/analysis_report.md`](results/analysis_report.md) (Gemini main study),
 [`results/cross_model_cell34.md`](results/cross_model_cell34.md) (other models, mixed team, critic replay),
 [`results/replication_cell35.md`](results/replication_cell35.md) (100 new bugs),
-[`results/validation_cell37.md`](results/validation_cell37.md) (answer-key check, stage-by-stage recall, re-runs).
+[`results/validation_cell37.md`](results/validation_cell37.md) (answer-key check, stage-by-stage recall, re-runs),
+[`results/advisor_checks/`](results/advisor_checks/) (corrected debate, matching check, file recall, cost per stage;
+Cells 40-48). Reports written before the correction (for example `cross_model_cell34.md`, `replication_cell35.md`)
+contain the ORIGINAL debate numbers; they are kept for reference.
 
-![Single agent vs team across models and bug sets](results/figures/fig_replication_top1.png)
-![Where bugs are lost, by model](results/figures/fig_funnel_crossmodel.png)
-![Accuracy versus cost](results/figures/fig_accuracy_cost_v2.png)
+![Single agent and team before and after the debate](results/figures/fig_4_8_before_after_debate_fixed.png)
+![Where bugs are lost, three teams](results/figures/fig_4_7_stages_three_teams_fixed.png)
+![Accuracy versus cost](results/figures/fig_4_1_accuracy_cost_v3.png)
+
+## Corrections after the advisor's review
+
+Made on 10 December 2026, before the thesis was submitted. No new algorithm and no new experiment was added.
+
+1. **Debate round 2 (implementation error, corrected and re-run).** In the first implementation the Critic in
+   round 2 received the new ranking but still the Verifier's verdicts from before the debate. The Critic now receives
+   the verification verdicts followed by the Verifier's labelled round-1 replies (`colab/cell45_fix_debate_round2.py`).
+   Only round 2 was re-run, from the stored states, for every bug-run that had a second round (77 of 153 Gemini
+   bug-runs, 235 of 300 replication bug-runs, 43, 46 and 17 bug-runs of the gpt-oss team, the mixed team and the
+   critic replay), with the same models and settings (about EUR 10.2 at list prices). Everything before round 2 is
+   unchanged. The original states are kept; the corrected ones are in `MA_states_<run>_fixr2/`. Because the
+   re-run is a new random sample (temperature 1.0), small before/after differences mix the fix with run-to-run noise.
+2. **Answer-key matching check.** Methods are matched by file and method name, so overloads are not distinguished.
+   Every hit in the first five answers was checked against the buggy source: with explicit evidence (parameter
+   types, class or path written by the model) the scores did not change on the 51 bugs and changed by at most 0.6
+   points on the 100 new bugs. A conservative estimate (every ambiguous hit counted as a miss) changed no test result.
+3. **File recall** now counts only files that contain a faulty method (replication: single agent 66.7, team 71.7
+   bugs per run); all dependent numbers were recomputed.
+4. **Cost per stage** (MA-hyp, MA-coop, MA-debate) instead of one team cost for all stages.
+5. **Every table of the thesis was regenerated from the raw outputs** (Cells 44, 46-48). The only differences were
+   one copied confidence interval (corrected) and the documented 0.001 MRR rounding difference.
 
 ## Contributions
 
@@ -140,8 +184,13 @@ The orchestrator never uses the answer key. The Critic sees the code of the rank
   Defects4J lists of modified classes for all 812 bugs). Metrics: Top-1/3/5, MRR, file recall, tokens, latency.
   Statistics use the bug as the unit (exact McNemar on majority outcomes, Wilcoxon, bootstrap 95% CI, project-level
   checks). API or format errors are never counted as misses: the bug is run again.
-- Experiments ran between 2026-11-10 and 2026-12-04 in Google Colab. Total cost about EUR 118 of Google Cloud
-  free-trial credit (list-price estimates in the cells), of which about EUR 19 for the experiments with gpt-oss.
+- Experiments ran between 2026-11-10 and 2026-12-04 in Google Colab; the corrected debate round 2 was re-run on
+  2026-12-10. Total billed: EUR 128.38 of the EUR 134.72 Google Cloud free-trial credit (billing state
+  10 December 2026), including the re-run (about EUR 10.2 at list prices).
+- Random seeds: replication sample 20261203; bootstrap of majority-outcome differences and project-cluster
+  bootstrap 10,000 resamples, seed 12345; bootstrap of mean-over-runs differences and the conditional / both-read
+  analyses 5,000 resamples, seed 20261205 (Cell 41); the interval after the corrected debate in the replication
+  10,000 resamples, seed 12345 (Cell 44). Model sampling has no fixed seed.
 
 ## Limitations
 
@@ -154,10 +203,14 @@ The orchestrator never uses the answer key. The Critic sees the code of the rank
   order is unchanged (`colab/cell22_robustness.py`). "Hard" means hard for that model.
 - **SA-sameFiles** is not a full equal-information control (project-wide method-body tool of the team).
 - **Pilot bugs inside the test set**: the 5 bugs of the multi-agent pilot are part of the 51; no prompt or code was
-  changed after the pilot, and the pilot run is not part of any reported result.
+  changed after the pilot, except for the later correction of debate round 2, and the pilot run is not part of any
+  reported result.
+- **Unequal information and list lengths**: the team reads more files than the single agent (3.07 vs 2.08 with
+  Gemini), and gpt-oss returns longer lists than Gemini; both can affect the comparisons.
 - **Proposal vs. study**: the proposal listed Tarantula and GPT-4 / LLaMA-3 / DeepSeek-Coder; without a paid API
   budget or a GPU, Gemini, gpt-oss-120b and Ochiai (27 bugs with public coverage data) were evaluated.
-- **Answer key**: method names are matched without overloads; the fixed method is taken as the faulty method.
+- **Answer key**: method names are matched without overloads (effect checked, see Corrections, point 2); the fixed
+  method is taken as the faulty method.
 - **Inputs**: only the first failing test is used; stack traces are cut at 8,000 characters.
 - **Reproducibility**: hosted API models can change; temperature 1.0 is handled with 3 runs per main configuration,
   and all raw model outputs are published so every analysis can be repeated without model calls.
@@ -169,8 +222,10 @@ colab/   the Colab cells, in the order they were run (paste each "=== Cell N" bl
 data/    ground_truth_all.csv (answer key of the 268 main-study bugs), ground_truth_v2.csv (40 pilot bugs),
          hard_bugs.csv (the 51 hard bugs), raw_outputs.zip (main study: every model answer, team transcripts,
          usage logs and inputs), raw_outputs_extension.zip (extension: 812-bug answer key, gpt-oss hard bugs,
-         the 100-bug sample, all runs with gpt-oss / mixed team / critic replay, inputs of the 100 bugs)
-results/ analysis reports and figures
+         the 100-bug sample, all runs with gpt-oss / mixed team / critic replay, inputs of the 100 bugs),
+         raw_outputs_fixr2.zip (the corrected debate round 2: MA_states_<run>_fixr2/ and
+         MA_usage_<run>_fixr2.jsonl for the 9 team runs; the original files are unchanged)
+results/ analysis reports and figures; results/advisor_checks/ = reports of Cells 40-48
 ```
 
 | File | What it does |
@@ -202,6 +257,16 @@ results/ analysis reports and figures
 | `cell36_samefiles_ext_gptoss.py` | SA-sameFiles with gpt-oss on the 100 new bugs (Cell 16 code embedded unchanged) |
 | `cell37_validation_checks.py` | answer key vs Defects4J modified classes; stage-by-stage candidate recall; effect of re-runs |
 | `cell38_export_extension.py` | export of the extension data (`data/raw_outputs_extension.zip`) |
+| `cell39_export_paper_package.py` | read-only export of all stored files for the paper (credentials removed from the copies) |
+| `cell40_identity_clues.py` | do visible bug or issue numbers in the test go with no-code success? (exploratory) |
+| `cell41_independent_check.py` | independent recomputation of the main numbers from the raw files; mean-over-runs bootstrap intervals |
+| `cell41b_independent_check_samefiles.py` / `cell41c_independent_check_secondary.py` | the same for SA-sameFiles and for the secondary numbers |
+| `cell42_conditional_on_file.py` | Top-1 accuracy given that the faulty file was read |
+| `cell43_file_choice_overlap.py` | which file-choosing agent found the faulty file; number of files read |
+| `cell44_advisor_checks.py` | completeness, answer-key matching audit, file recall, cost per stage, all main tables regenerated |
+| `cell45_fix_debate_round2.py` | correction of debate round 2 and re-run of only round 2 from the stored states (paid, budget-capped) |
+| `cell46_advisor_followup.py` | matching scores (official / corrected / conservative), corrected file recall and dependent analyses |
+| `cell47_advisor_final_checks.py` / `cell48_advisor_last_numbers.py` | every remaining number with the corrected debate |
 
 Run names: Gemini team run 1 is stored as `ma_run` (without the 1), runs 2 and 3 as `ma_run2`, `ma_run3`; Gemini SA
 runs `hard_run1..3`, SA-sameFiles `same_ma_run1..3`; gpt-oss on the 51 bugs `gptoss_sa_run1`, `gptoss_ma_run1`; mixed
@@ -217,13 +282,15 @@ team `mixed_ma_run1`; critic replay `critic_replay_gpt_oss_120b`; 100-bug replic
    resumable: after a Colab reset, run Cell 1, Cell 4 (and Cell 26) again and re-run the same cell.
 
 Results will not be identical (temperature 1.0, model updates), which is why main configurations were run 3 times.
-All analyses can be repeated **without any model calls** from `data/raw_outputs.zip` and
-`data/raw_outputs_extension.zip`: unzip both into `MyDrive/thesis/` together with the CSV files in `data/`.
+All analyses can be repeated **without any model calls** from `data/raw_outputs.zip`,
+`data/raw_outputs_extension.zip` and `data/raw_outputs_fixr2.zip`: unzip all three into `MyDrive/thesis/` together
+with the CSV files in `data/`, then run Cell 1 and the analysis cells (15, 18, 34, 35, 41-44, 46-48).
 
 ## Citation
 
 > T. Ramezani. *Coordinated Multi-Agent Reasoning with Large Language Models for Automated Bug Localization.*
-> M.Sc. thesis, Istinye University, Istanbul, 2026.
+> M.Sc. thesis, Istinye University, Istanbul, 2026. Code and data: this repository, final version of
+> 11 December 2026 (commit given in reference [18] of the thesis).
 
 ## License
 
