@@ -1,0 +1,813 @@
+project,bug_id,in_main_268,test,method_clue,id_strong,id_weak,id_channels,id_matches,weak_match,gemini_nocode_top5,gptoss_nocode_top5
+Chart,1,True,test2947660,True,True,False,test method name,2947660,,True,True
+Chart,2,True,testBug2849731_2,True,True,False,test method name,2849731 | Bug2849731,,True,True
+Chart,3,True,testCreateCopy3,True,False,False,,,,True,True
+Chart,4,True,testXYAutoRange1,True,False,False,,,,True,True
+Chart,5,True,testBug1955483,True,True,False,test method name,1955483 | Bug1955483,,True,True
+Chart,6,True,testSerialization,False,False,False,,,,True,True
+Chart,8,True,testConstructor,True,False,False,,,,True,True
+Chart,9,True,testBug1864222,True,True,False,test method name,1864222 | Bug1864222,,True,True
+Chart,10,True,testGenerateURLFragment,True,False,False,,,,True,True
+Chart,11,True,testEqualGeneralPaths,True,False,False,,,,True,True
+Chart,12,True,testConstructor,True,False,False,,,,True,True
+Chart,13,True,testSizingWithWidthConstraint,True,False,False,,,,True,True
+Chart,14,True,testRemoveRangeMarker,True,False,False,,,,True,True
+Chart,15,True,testDrawWithNullDataset,False,False,False,,,,False,False
+Chart,16,True,testGetCategoryIndex,True,False,False,,,,True,True
+Chart,17,True,testBug1832432,True,True,False,test method name,1832432 | Bug1832432,,True,True
+Chart,18,True,testBug1835955,True,True,False,test method name,1835955 | Bug1835955,,True,False
+Chart,19,True,testGetRangeAxisIndex,True,False,False,,,,True,True
+Chart,20,True,test1808376,True,True,False,test method name,1808376,,True,True
+Chart,21,True,testGetRangeBounds,True,False,False,,,,True,True
+Chart,22,True,testRemoveColumnByKey,True,False,False,,,,True,True
+Chart,24,True,testGetPaint,True,False,False,,,,True,True
+Chart,25,True,testDrawWithNullMeanVertical,False,False,False,,,,True,False
+Chart,26,True,testDrawWithNullInfo,False,False,False,,,,False,False
+Cli,1,True,testCLI13,True,True,False,test class name;test method name,CLI13,,True,True
+Cli,2,True,test,False,True,False,test class name,CLI51,,False,False
+Cli,3,True,testSimplePattern,False,False,False,,,,True,False
+Cli,4,True,testMissingOptionsException,False,False,False,,,,True,False
+Cli,5,True,testStripLeadingHyphens,True,False,False,,,,True,True
+Cli,8,True,testPrintWrapped,True,False,False,,,,True,True
+Cli,9,True,testMissingOptionsException,False,False,False,,,,False,False
+Cli,10,True,testReuseOptionsTwice,False,False,False,,,,True,False
+Cli,11,True,testPrintOptionWithEmptyArgNameUsage,False,False,False,,,,True,False
+Cli,12,True,testShortWithEqual,False,False,False,,,,True,True
+Cli,13,True,testLoopingOptionLookAlike2,False,False,False,,,,False,False
+Cli,14,True,testFileValidator,True,True,False,test class name,CLI144,,False,True
+Cli,15,True,testSingleOptionSingleArgument,True,True,False,test class name,CLI158,,False,False
+Cli,16,True,testMultipleChildOptions,False,True,False,test class name,CLI123,,False,False
+Cli,17,True,testStopBursting,False,False,False,,,,True,False
+Cli,18,True,testStop2,False,False,False,,,,True,True
+Cli,19,True,testUnrecognizedOption2,False,False,False,,,,True,False
+Cli,20,True,testStop3,False,False,False,,,,True,True
+Cli,21,True,testNegativeNumber,False,True,False,test class name,CLI150,,True,False
+Cli,22,True,testGroovy,False,False,False,,,,True,False
+Cli,23,True,testInfiniteLoop,True,True,False,stack trace;test class name,CLI-162 | CLI162,,True,True
+Cli,24,True,testLongLineChunkingIndentIgnored,True,True,False,test class name,CLI162,,True,True
+Cli,25,True,testLongLineChunkingIndentIgnored,False,True,False,test class name,CLI162,,True,True
+Cli,26,True,testBuilderIsResettedAlways,True,False,False,,,,True,True
+Cli,27,True,testOptionGroupLong,False,False,False,,,,False,True
+Cli,28,True,testPropertyOptionFlags,False,False,False,,,,True,False
+Cli,29,True,testStripLeadingAndTrailingQuotes,True,False,False,,,,True,True
+Cli,30,True,testPropertyOptionGroup,True,False,False,,,,True,True
+Cli,31,True,testDefaultArgName,False,False,False,,,,True,True
+Cli,32,False,testRenderWrappedTextWordCut,True,False,False,,,,,True
+Cli,33,False,testIndentedHeaderAndFooter,False,True,False,test code,CLI-207,,,True
+Cli,34,False,testGetParsedOptionValue,False,False,False,,,,,False
+Cli,35,False,testExactOptionNameMatch,False,True,False,test class name,CLI252,,,False
+Cli,37,False,shouldParseShortOptionWithoutValue,False,True,False,test class name,CLI265,,,False
+Cli,38,False,shouldParseConcatenatedShortOptions,False,True,False,test class name,CLI265,,,False
+Cli,39,False,testExistingFilePattern,False,False,False,,,,,False
+Cli,40,False,testCreateValueInteger_failure,True,False,False,,,,,True
+Closure,1,True,testSimpleModeLeavesUnusedParams,False,False,False,,,,False,False
+Closure,2,True,testBadInterfaceExtendsNonExistentInterfaces,True,False,False,,,,True,True
+Closure,3,True,testDoNotInlineCatchExpression1a,False,False,False,,,,True,False
+Closure,4,True,testImplementsExtendsLoop,False,False,False,,,,False,False
+Closure,5,True,testNoInlineDeletedProperties,False,False,False,,,,False,False
+Closure,6,True,testTypeRedefinition,False,False,False,,,,True,False
+Closure,7,True,testGoogIsFunction2,False,False,False,,,,False,False
+Closure,8,True,testIssue820,False,True,False,test method name,Issue820,,True,False
+Closure,9,True,testGuessModuleName,False,False,False,,,,False,False
+Closure,10,True,testIssue821,False,True,False,test method name,Issue821,,False,False
+Closure,11,True,testGetprop4,False,False,False,,,,True,False
+Closure,12,True,testIssue794b,False,True,False,test method name,Issue794,,False,False
+Closure,13,True,testIssue787,False,True,False,test method name,Issue787,,False,False
+Closure,14,True,testIssue779,False,True,False,test method name,Issue779,,True,False
+Closure,16,True,testIssue772,False,True,False,test method name,Issue772,,True,False
+Closure,17,True,testIssue688,False,True,False,test method name,Issue688,,True,False
+Closure,18,True,testDependencySorting,False,False,False,,,,False,False
+Closure,19,True,testNoThisInference,True,False,False,,,,True,True
+Closure,20,True,testSimpleFunctionCall,False,False,False,,,,True,False
+Closure,21,True,testUselessCode,False,False,False,,,,True,True
+Closure,22,True,testUselessCode,False,False,False,,,,True,True
+Closure,23,True,testFoldGetElem,False,False,False,,,,False,False
+Closure,24,True,testNonAliasLocal,False,False,False,,,,False,False
+Closure,25,True,testBackwardsInferenceNew,False,False,False,,,,True,False
+Closure,26,True,testTransformAMDAndProcessCJS,False,False,False,,,,False,False
+Closure,27,True,testIssue727_1,True,True,False,test method name,Issue727,,True,True
+Closure,29,True,testObject10,False,False,False,,,,True,False
+Closure,30,True,testInlineAcrossSideEffect1,False,False,False,,,,True,False
+Closure,31,True,testDependencySortingWhitespaceMode,False,False,False,,,,False,False
+Closure,32,True,testIssue701,False,True,False,test method name,Issue701,,True,False
+Closure,33,True,testIssue700,False,True,False,test method name,Issue700,,False,False
+Closure,34,True,testManyAdds,True,False,False,,,,True,True
+Closure,35,True,testIssue669,False,True,False,test method name,Issue669,,False,False
+Closure,36,True,testSingletonGetter1,False,False,False,,,,False,False
+Closure,37,True,testIncompleteFunction,True,False,False,,,,True,True
+Closure,38,True,testMinusNegativeZero,False,False,False,,,,False,False
+Closure,39,True,testRecursiveRecord,False,False,False,,,,False,False
+Closure,40,True,testIssue284,False,True,False,test method name,Issue284,,True,False
+Closure,41,False,testMethodInference6,False,False,False,,,,,False
+Closure,42,False,testForEach,False,False,False,,,,,False
+Closure,43,False,testLends10,False,False,False,,,,,False
+Closure,44,False,testIssue620,False,True,False,test method name,Issue620,,,False
+Closure,45,False,testIssue618_1,False,True,False,test method name,Issue618,,,False
+Closure,46,False,testRecordTypeLeastSuperType2,True,False,False,,,,,True
+Closure,47,False,testParseSourceMetaMap,False,False,False,,,,,False
+Closure,48,False,testIssue586,False,True,False,test method name,Issue586,,,False
+Closure,49,False,testInline19b,False,False,False,,,,,False
+Closure,50,False,testStringJoinAdd,False,False,False,,,,,False
+Closure,51,False,testIssue582,False,True,False,test method name,Issue582,,,False
+Closure,52,False,testNumericKeys,False,False,False,,,,,False
+Closure,53,False,testBug545,True,True,False,test method name,Bug545,,,True
+Closure,54,False,testIssue537a,False,True,False,test method name,Issue537,,,False
+Closure,55,False,testIssue538,False,True,False,test method name,Issue538,,,False
+Closure,56,False,testExceptNoNewLine,False,False,False,,,,,False
+Closure,57,False,testRequire,False,False,False,,,,,False
+Closure,58,False,testExpressionInForIn,True,False,False,,,,,True
+Closure,59,False,testCheckGlobalThisOff,False,False,False,,,,,False
+Closure,60,False,testIssue504,False,True,False,test method name,Issue504,,,False
+Closure,61,False,testCall1,False,False,False,,,,,False
+Closure,62,False,testFormatErrorSpaceEndOfLine1,True,False,False,,,,,False
+Closure,64,False,testES5StrictUseStrictMultipleInputs,True,False,False,,,,,True
+Closure,65,False,testZero,False,False,False,,,,,False
+Closure,66,False,testGetTypedPercent5,False,False,False,,,,,True
+Closure,67,False,testAliasing7,False,False,False,,,,,False
+Closure,68,False,testIssue477,True,True,False,test method name,Issue477,,,True
+Closure,69,False,testThisTypeOfFunction2,False,False,False,,,,,True
+Closure,70,False,testDuplicateLocalVarDecl,False,False,False,,,,,False
+Closure,71,False,testNoPrivateAccessForProperties6,False,False,False,,,,,False
+Closure,72,False,testInlineFunctions31,False,False,False,,,,,False
+Closure,73,False,testUnicode,False,False,False,,,,,False
+Closure,74,False,testFoldComparison3,False,False,False,,,,,False
+Closure,75,False,testIEString,False,False,False,,,,,False
+Closure,76,False,testInExpression2,False,False,False,,,,,False
+Closure,77,False,testZero,False,False,False,,,,,False
+Closure,78,False,testFoldArithmetic,False,False,False,,,,,False
+Closure,79,False,testIssue,True,False,False,,,,,True
+Closure,80,False,testIsBooleanResult,False,False,False,,,,,False
+Closure,81,False,testUnnamedFunctionStatement,False,False,False,,,,,False
+Closure,82,False,testIssue301,False,True,False,test method name,Issue301,,,False
+Closure,83,False,testVersionFlag2,False,False,False,,,,,True
+Closure,84,False,testDestructuringAssignForbidden4,False,False,False,,,,,False
+Closure,85,False,testCascadedRemovalOfUnlessUnconditonalJumps,False,False,False,,,,,False
+Closure,86,False,testLocalValue1,False,False,False,,,,,False
+Closure,87,False,testIssue291,False,True,False,test method name,Issue291,,,False
+Closure,88,False,testIssue297,False,True,False,test method name,Issue297,,,False
+Closure,89,False,testAddPropertyToChildOfUncollapsibleFunctionInLocalScope,False,False,False,,,,,False
+Closure,90,False,testBackwardsTypedefUse8,False,False,False,,,,,False
+Closure,91,False,testLendsAnnotation3,False,False,False,,,,,False
+Closure,92,False,testProvideInIndependentModules4,False,True,False,test code,bug 261 | code.google.com/p/closure-compiler/issues/detail?id=261,,,False
+Closure,94,False,testValidDefine,False,False,False,,,,,True
+Closure,95,False,testQualifiedNameInference5,False,False,False,,,,,False
+Closure,96,False,testFunctionArguments16,False,False,False,,,,,False
+Closure,97,False,testFoldBitShifts,False,False,False,,,,,False
+Closure,98,False,testNoInlineAliasesInLoop,False,False,False,,,,,False
+Closure,99,False,testPropertyOfMethod,False,False,False,,,,,False
+Closure,100,False,testStaticFunction6,False,False,False,,,,,False
+Closure,101,False,testProcessClosurePrimitives,False,False,False,,,,,True
+Closure,102,False,testIssue115,False,True,False,test method name,Issue115,,,False
+Closure,103,False,testInstanceOfThrowsException,False,False,False,,,,,False
+Closure,104,False,testGreatestSubtypeUnionTypes5,False,False,False,,,,,False
+Closure,105,False,testStringJoinAdd,False,False,False,,,,,False
+Closure,106,False,testJSDocComments,False,False,False,,,,,False
+Closure,107,False,testGetMsgWiringNoWarnings,False,False,False,,,,,False
+Closure,108,False,testIssue1144,False,True,False,test method name,Issue1144,,,False
+Closure,109,False,testStructuralConstructor2,True,False,False,,,,,True
+Closure,110,False,testHoistedFunctionDeclaration,False,False,False,,,,,False
+Closure,112,False,testIssue1058,False,True,False,test method name,Issue1058,,,False
+Closure,113,False,testNoUndeclaredVarWhenUsingClosurePass,False,False,False,,,,,False
+Closure,114,False,testAssignWithCall,False,False,False,,,,,False
+Closure,115,False,testBug4944818,False,True,False,test method name,4944818 | Bug4944818,,,False
+Closure,116,False,testIssue1101a,False,True,False,test method name,Issue1101,,,False
+Closure,117,False,testIssue1047,False,True,False,test method name,Issue1047,,,False
+Closure,118,False,testOneType4,False,False,False,,,,,False
+Closure,119,False,testGlobalCatch,False,False,False,,,,,False
+Closure,120,False,testExternalIssue1053,False,True,False,test method name,Issue1053,,,False
+Closure,121,False,testExternalIssue1053,False,True,False,test method name,Issue1053,,,False
+Closure,122,False,testSuspiciousBlockCommentWarning3,False,False,False,,,,,False
+Closure,123,False,testPrintInOperatorInForLoop,False,False,False,,,,,False
+Closure,124,False,testIssue1017,False,True,False,test method name,Issue1017,,,False
+Closure,125,False,testIssue1002,True,True,False,test method name,Issue1002,,,True
+Closure,126,False,testDontRemoveBreakInTryFinally,False,False,False,,,,,False
+Closure,127,False,testIssue4177428_return,False,True,False,test method name,4177428 | Issue4177428,,,False
+Closure,128,False,testIssue942,False,True,False,test method name,Issue942,,,False
+Closure,129,False,testIssue937,False,True,False,test method name,Issue937,,,False
+Closure,130,False,testIssue931,False,True,False,test method name,Issue931,,,False
+Closure,131,False,testQuotedProps,False,False,False,,,,,False
+Closure,132,False,testIssue925,False,True,False,test method name,Issue925,,,False
+Closure,133,False,testTextExtents,False,False,False,,,,,False
+Closure,134,False,testImplementsAndExtends,False,False,False,,,,,True
+Closure,135,False,testRewritePrototypeMethods2,False,False,False,,,,,False
+Closure,136,False,testIssue2508576_1,False,True,False,test method name,2508576 | Issue2508576,,,False
+Closure,137,False,testOnlyInversion3,False,False,False,,,,,False
+Closure,138,False,testGoogIsArrayOnNull,False,False,False,,,,,False
+Closure,139,False,testNormalizeFunctionDeclarations,False,False,False,,,,,True
+Closure,140,False,testEmptyModule,False,False,False,,,,,False
+Closure,141,False,testCanExposeExpression2,False,False,False,,,,,False
+Closure,142,False,testParameter4,False,False,False,,,,,False
+Closure,143,False,testDefineFlag3,True,False,False,,,,,True
+Closure,144,False,testTypeAnnotationsAssign,False,False,False,,,,,False
+Closure,145,False,testFunctionSafariCompatiblity,False,False,False,,,,,False
+Closure,146,False,testEqCondition4,False,False,False,,,,,False
+Closure,147,False,testIssue182a,False,True,False,test method name,Issue182,,,False
+Closure,148,False,testFoldTypeof,False,False,False,,,,,False
+Closure,149,False,testCharSetExpansion,False,False,False,,,,,False
+Closure,150,False,testNamespacedFunctionStubLocal,False,False,False,,,,,False
+Closure,151,False,testVersionFlag,False,False,False,,,,,False
+Closure,152,False,testBackwardsTypedefUse1,True,False,False,,,,,True
+Closure,153,False,testDuplicateVarInExterns,False,False,False,,,,,False
+Closure,154,False,testInterfaceInheritanceCheck12,False,False,False,,,,,False
+Closure,155,False,testArgumentsModifiedInInnerFunction,False,False,False,,,,,False
+Closure,156,False,testAliasedTopLevelEnum,False,False,False,,,,,False
+Closure,157,False,testObjectLit2,False,False,False,,,,,False
+Closure,158,False,testWarningGuardOrdering2,False,False,False,,,,,False
+Closure,159,False,testIssue423,False,True,False,test method name,Issue423,,,False
+Closure,160,False,testCheckSymbolsOverrideForQuiet,False,False,False,,,,,False
+Closure,161,False,testIssue522,False,True,False,test method name,Issue522,,,False
+Closure,162,False,testForwardJsDoc,False,False,False,,,,,False
+Closure,163,False,testIssue600b,False,True,False,test method name,Issue600,,,False
+Closure,164,False,testMethodInference7,False,False,False,,,,,False
+Closure,165,False,testIssue725,False,True,False,test method name,Issue725,,,False
+Closure,166,False,testRecordInference,False,False,False,,,,,False
+Closure,167,False,testIssue783,False,True,False,test method name,Issue783,,,False
+Closure,168,False,testIssue726,False,True,False,test method name,Issue726,,,False
+Closure,170,False,testVarAssinInsideHookIssue965,False,True,False,test method name,Issue965,,,False
+Closure,171,False,testIssue1023,False,True,False,test method name,Issue1023,,,False
+Closure,172,False,testIssue1024,False,True,False,test method name,Issue1024,,,False
+Closure,173,False,testPrint,False,False,False,,,,,False
+Closure,174,False,testIssue1103a,False,True,False,test method name,Issue1103,,,False
+Closure,175,False,testIssue1101a,False,True,False,test method name,Issue1101,,,True
+Closure,176,False,testIssue1056,False,True,False,test method name,Issue1056,,,False
+Codec,1,False,testLocaleIndependence,False,False,False,,,,,False
+Codec,2,False,testBase64EmptyInputStream,False,False,False,,,,,False
+Codec,3,False,testDoubleMetaphoneAlternate,False,False,False,,,,,True
+Codec,4,False,testEncoder,True,True,False,test class name,Codec13,,,False
+Codec,5,False,testCodec98NPE,True,True,False,test method name,Codec98,,,True
+Codec,6,False,testCodec101,True,True,False,test method name,Codec101,,,True
+Codec,7,False,testByteToStringVariations,True,False,False,,,,,True
+Codec,8,False,testCodec105,True,True,False,test method name,Codec105,,,True
+Codec,9,False,testCodec112,True,True,False,test method name,Codec112,,,True
+Codec,10,False,testEndMb,False,False,False,,,,,False
+Codec,11,False,testSkipNotEncodedCRLF,True,False,False,,,,,True
+Codec,15,False,testHWRuleEx1,False,False,False,,,,,False
+Codec,17,False,testNewStringNullInput_CODEC229,True,True,False,test method name,CODEC229,,,True
+Codec,18,False,testEqualsCS1,True,False,False,,,,,True
+Collections,1,False,testEntryIteratorSetValue2,True,False,False,,,,,True
+Collections,2,False,testInclude,True,False,False,,,,,True
+Collections,3,False,testRemoveAll,True,False,False,,,,,True
+Collections,4,False,testPutWithList,True,False,False,,,,,True
+Collections,5,False,testIntCollectionAddAll,True,False,False,,,,,True
+Collections,6,False,testCollections261,True,True,False,test method name,Collections261,,,True
+Collections,7,False,testKeySet2,False,False,False,,,,,False
+Collections,8,False,testCollections220,False,True,False,test method name,Collections220,,,True
+Collections,9,False,testCollections271,True,True,False,test method name,Collections271,,,True
+Collections,12,False,testCollections271,True,True,False,test method name,Collections271,,,True
+Collections,13,False,testCollections299,True,True,False,test method name,Collections299,,,True
+Collections,14,False,testLocaleIndependence,False,False,False,,,,,True
+Collections,15,False,testCollections304,True,True,False,test method name,Collections304,,,True
+Collections,16,False,testCollections307,True,True,False,test method name,Collections307,,,True
+Collections,17,False,objectFactoryUsesEqualsForTest,False,False,False,,,,,True
+Collections,18,False,testRetainAllCollections426,True,True,False,test method name,Collections426,,,True
+Collections,19,False,testSetCollections444,True,True,False,test method name,Collections444,,,True
+Collections,20,False,testBugCollections447,True,True,False,test method name,Collections447,,,True
+Collections,21,False,testSubListIsUnmodifiable,True,False,False,,,,,True
+Collections,22,False,testCOLLECTIONS_474_nullValues,True,True,False,test method name,COLLECTIONS_474,,,True
+Collections,23,False,testUnmodifiableTrie,True,False,False,,,,,False
+Collections,24,False,testDecorateFactory,True,False,False,,,,,True
+Collections,25,False,testCollatedIterator,True,False,False,,,,,True
+Collections,26,False,testEqualsAfterSerializationOfDerivedClass,False,False,False,,,,,False
+Compress,1,True,testCpioUnarchive,True,False,False,,,,False,False
+Compress,2,True,testArDelete,True,False,False,,,,True,False
+Compress,3,True,testFinish,True,False,False,,,,False,True
+Compress,4,True,testJarMarker,True,False,False,,,,False,False
+Compress,5,True,testRead7ZipMultiVolumeArchiveForStream,True,False,False,,,,True,True
+Compress,6,True,testNotEquals,True,False,False,,,,True,True
+Compress,7,True,testRoundTripNames,False,True,False,test code,COMPRESS-114,,True,True
+Compress,8,True,testParseOctalInvalid,True,False,False,,,,True,True
+Compress,9,True,testCount,True,False,False,,,,True,True
+Compress,10,True,testReadWinZipArchive,False,False,False,,,,True,False
+Compress,11,True,shortTextFilesAreNoTARs,True,False,False,,,,True,True
+Compress,12,True,testCOMPRESS178,True,True,False,test code;test method name,COMPRESS-178 | COMPRESS178,,True,True
+Compress,13,True,winzipBackSlashWorkaround,False,False,False,,,,True,True
+Compress,14,True,workaroundForBrokenTimeHeader,True,False,False,,,,True,True
+Compress,15,True,testNullCommentEqualsEmptyComment,True,False,False,,,,True,True
+Compress,16,True,aiffFilesAreNoTARs,True,False,False,,,,True,True
+Compress,17,True,testCompress197,False,True,False,stack trace;test code;test method name,COMPRESS-197 | Compress197,,True,False
+Compress,18,True,testWriteNonAsciiDirectoryNamePosixMode,True,False,False,,,,True,True
+Compress,19,True,testExcessDataInZip64ExtraField,True,True,False,test code,COMPRESS-228,,True,True
+Compress,20,True,testCpioUnarchiveCreatedByRedlineRpm,True,False,False,,,,True,True
+Compress,21,True,testSevenEmptyFiles,False,False,False,,,,True,False
+Compress,22,True,testPartialReadTruncatedData,True,False,False,,,,True,True
+Compress,23,True,testCompressedHeaderWithNonDefaultDictionarySize,True,True,False,test code,COMPRESS-256,,True,True
+Compress,24,True,testParseOctal,True,False,False,,,,True,True
+Compress,25,True,testReadingOfFirstStoredEntry,True,True,False,test code,COMPRESS-264,,False,False
+Compress,26,True,skipUsingRead,True,False,False,,,,True,True
+Compress,27,True,testParseOctal,True,False,False,,,,True,True
+Compress,28,True,shouldThrowAnExceptionOnTruncatedEntries,False,True,False,test code,COMPRESS-279,,True,True
+Compress,29,True,testEncodingInputStream,False,False,False,,,,True,True
+Compress,30,True,readOfLength0ShouldReturn0,True,False,False,,,,True,True
+Compress,31,False,testCOMPRESS178,False,True,False,test code;test method name,COMPRESS-178 | COMPRESS178,,,False
+Compress,32,False,shouldReadBigGid,True,False,False,,,,,True
+Compress,33,False,testDetection,True,False,False,,,,,True
+Compress,34,False,testParseReparse,False,False,False,,,,,False
+Compress,35,False,testCOMPRESS335,False,True,False,test code;test method name,COMPRESS-335 | COMPRESS335,,,False
+Compress,36,False,readEntriesOfSize0,True,True,False,test code,COMPRESS-348,,,True
+Compress,37,False,survivesBlankLinesInPaxHeader,True,True,False,test code,COMPRESS-355,,,True
+Compress,38,False,survivesPaxHeaderWithNameEndingInSlash,False,True,False,test code,COMPRESS-356,,,False
+Compress,39,False,sanitizeShortensString,True,False,False,,,,,True
+Compress,40,False,littleEndianWithOverflow,True,False,False,,,,,True
+Compress,41,False,testListAllFilesWithNestedArchive,False,False,False,,,,,False
+Compress,42,False,isUnixSymlinkIsFalseIfMoreThanOneFlagIsSet,True,True,False,test code,COMPRESS-379,,,True
+Compress,43,False,doesntWriteDataDescriptorWhenAddingRawEntries,True,False,False,,,,,True
+Compress,44,False,testClassInstantiationWithParameterBeingNullThrowsNullPointerExceptionOne,True,False,False,,,,,True
+Compress,45,False,testRoundTripOctalOrBinary8,True,False,False,,,,,True
+Compress,46,False,testGettersSetters,False,False,False,,,,,False
+Compress,47,False,properlyMarksEntriesAsUnreadableIfUncompressedSizeIsUnknown,True,False,False,,,,,True
+Csv,1,True,testGetLineNumberWithCR,False,False,False,,,,True,False
+Csv,2,True,testGetStringInconsistentRecord,True,False,False,,,,True,True
+Csv,3,True,testEscapedMySqlNullValue,False,False,False,,,,True,False
+Csv,4,True,testNoHeaderMap,True,False,False,,,,True,True
+Csv,5,True,testNullRecordSeparatorCsv106,False,True,False,test method name,Csv106,,True,False
+Csv,6,True,testToMapWithShortRecord,True,False,False,,,,True,True
+Csv,7,True,testDuplicateHeaderEntries,False,False,False,,,,True,False
+Csv,8,True,testDuplicateHeaderElements,True,False,False,,,,True,True
+Csv,9,True,testToMapWithNoHeader,True,False,False,,,,True,True
+Csv,10,True,testHeader,True,False,False,,,,True,False
+Csv,11,True,testHeaderMissingWithNull,True,False,False,,,,True,True
+Csv,13,True,testMySqlNullOutput,False,False,False,,,,True,True
+Csv,14,True,testEscapeNull1,False,False,False,,,,True,False
+Csv,15,True,testDontQuoteEuroFirstChar,False,False,False,,,,False,False
+Csv,16,True,testIteratorSequenceBreaking,True,False,False,,,,True,True
+Gson,1,True,testSingle,True,False,False,,,,True,True
+Gson,2,True,testJsonElementTypeMismatch,False,False,False,,,,False,False
+Gson,3,True,testConcurrentMap,False,False,False,,,,False,False
+Gson,4,True,testTopLevelValueTypeWithSkipValue,True,False,False,,,,True,True
+Gson,5,True,testDateDeserializationISO8601,True,False,False,,,,True,True
+Gson,6,True,testNullSafeBugDeserialize,True,False,False,,,,True,False
+Gson,7,True,testMapDeserializationWithUnquotedLongKeys,True,False,False,,,,True,False
+Gson,8,True,testInterfaceInstantiation,True,False,False,,,,True,True
+Gson,10,True,testPrimitiveFieldAnnotationTakesPrecedenceOverDefault,False,False,False,,,,True,False
+Gson,12,True,testSkipValue_filledJsonObject,True,False,False,,,,True,True
+Gson,13,True,testNegativeZero,False,False,False,,,,True,False
+Gson,14,True,testDoubleSupertype,True,False,False,,,,True,True
+Gson,15,True,testNonFiniteDoublesWhenLenient,True,False,False,,,,True,True
+Gson,16,True,testRecursiveTypeVariablesResolve12,True,False,False,,,,True,True
+Gson,17,True,testUnexpectedToken,True,False,False,,,,True,True
+Gson,18,True,testIssue1107,False,True,False,test method name,Issue1107,,False,False
+JacksonCore,1,True,testAllowNaN,False,False,False,,,,False,True
+JacksonCore,2,True,testMangledNumbersBytes,False,False,False,,,,True,True
+JacksonCore,3,True,testOffsetWithInputOffset,False,False,False,,,,True,True
+JacksonCore,4,True,testExpand,True,False,False,,,,True,True
+JacksonCore,5,True,testWonkyNumber173,True,False,True,,,173,True,True
+JacksonCore,6,True,testIZeroIndex,False,False,False,,,,True,True
+JacksonCore,7,True,testFailOnWritingStringNotFieldNameBytes,False,False,False,,,,False,False
+JacksonCore,8,True,testEmpty,True,False,False,,,,True,True
+JacksonCore,9,True,testGetValueAsTextBytes,False,False,False,,,,True,False
+JacksonCore,10,True,testIssue207,False,True,False,test method name,Issue207,,False,False
+JacksonCore,11,True,testSymbolTableExpansionBytes,False,False,False,,,,False,False
+JacksonCore,12,True,testOffsetWithObjectFieldsUsingReader,True,False,False,,,,True,True
+JacksonCore,14,True,testAllocations,False,False,False,,,,True,False
+JacksonCore,15,True,testNotAllowMultipleMatches,False,False,False,,,,True,True
+JacksonCore,16,True,testInitialized,True,False,False,,,,True,True
+JacksonCore,17,True,testRawWithSurrogatesString,True,False,False,,,,True,True
+JacksonCore,18,True,testTooBigBigDecimal,True,False,False,,,,True,False
+JacksonCore,19,True,testLongerFloatingPoint,True,False,False,,,,True,True
+JacksonCore,20,True,testBinaryAsEmbeddedObject,True,False,False,,,,True,True
+JacksonCore,21,True,testTokensSingleMatchWithPath,True,False,False,,,,True,True
+JacksonCore,22,True,testSingleMatchFilteringWithPath,False,False,False,,,,True,True
+JacksonCore,23,True,testInvalidSubClass,True,False,False,,,,True,True
+JacksonCore,24,True,testToLongFailing,True,False,False,,,,True,True
+JacksonCore,25,True,testUnquotedIssue510,True,True,False,test method name,Issue510,,True,True
+JacksonCore,26,True,testLocationOffsets,True,False,False,,,,True,False
+JacksonDatabind,1,False,testNullColumn,False,False,False,,,,,False
+JacksonDatabind,2,False,testConversionOfPojos,False,False,False,,,,,True
+JacksonDatabind,3,False,testStringArray,True,False,False,,,,,True
+JacksonDatabind,4,False,testArrayIndexForExceptions,False,False,False,,,,,False
+JacksonDatabind,5,False,testDisappearingMixins515,False,False,True,,,515,,False
+JacksonDatabind,6,False,testISO8601MissingSeconds,False,False,False,,,,,False
+JacksonDatabind,7,False,testDelegateWithTokenBuffer,False,False,False,,,,,False
+JacksonDatabind,8,False,testStringBuilder,True,False,False,,,,,False
+JacksonDatabind,9,False,testClassKey,False,False,False,,,,,False
+JacksonDatabind,10,False,testIssue705,False,True,False,test method name,Issue705,,,True
+JacksonDatabind,11,False,testLocalType728,False,True,True,test code,Issue728,728,,False
+JacksonDatabind,12,False,testCustomMapValueDeser735,False,False,True,,,735,,False
+JacksonDatabind,13,False,testNullObjectId,True,False,False,,,,,False
+JacksonDatabind,14,False,testIssue744,True,True,False,test method name,Issue744,,,False
+JacksonDatabind,15,False,testIssue731,True,True,False,test method name,Issue731,,,False
+JacksonDatabind,16,False,testMixinWithBundles,False,False,False,,,,,False
+JacksonDatabind,17,False,testArrayWithDefaultTyping,False,False,False,,,,,False
+JacksonDatabind,18,False,testSimpleRootRecovery,True,False,False,,,,,True
+JacksonDatabind,19,False,testMapToProperties,False,False,False,,,,,False
+JacksonDatabind,20,False,testNamingWithObjectNode,False,False,False,,,,,True
+JacksonDatabind,22,False,testJsonValueWithCustomOverride,False,False,False,,,,,False
+JacksonDatabind,24,False,testDateFormatConfig,False,False,False,,,,,False
+JacksonDatabind,25,False,testByteArrayTypeOverride890,False,False,True,,,890,,False
+JacksonDatabind,27,False,testInverseExternalId928,True,False,True,,,928,,False
+JacksonDatabind,28,False,testIssue941,True,True,False,test method name,Issue941,,,False
+JacksonDatabind,29,False,testExternalTypeIdWithNull,True,False,False,,,,,True
+JacksonDatabind,30,False,testBigDecimal965,False,False,True,,,965,,False
+JacksonDatabind,31,False,testOutputContext,True,False,False,,,,,True
+JacksonDatabind,32,False,testNestedUntyped989,True,False,True,,,989,,False
+JacksonDatabind,33,False,testUnwrappedAsPropertyIndicator,False,False,False,,,,,False
+JacksonDatabind,34,False,testSimpleNumbers,True,False,False,,,,,True
+JacksonDatabind,35,False,testSimple,True,False,False,,,,,False
+JacksonDatabind,36,False,testLenient,False,False,False,,,,,False
+JacksonDatabind,37,False,testSimple,False,False,False,,,,,False
+JacksonDatabind,38,False,testExplicitMapType,True,False,False,,,,,True
+JacksonDatabind,39,False,testUnknownTypeIDRecovery,False,False,False,,,,,False
+JacksonDatabind,41,False,testDeprecatedTypeResolution,True,False,False,,,,,False
+JacksonDatabind,42,False,testLocale,False,False,False,,,,,False
+JacksonDatabind,43,False,testNullStringPropertyId,True,False,False,,,,,False
+JacksonDatabind,44,False,testIssue1125WithDefault,False,True,False,test method name,Issue1125,,,False
+JacksonDatabind,45,False,testDateDefaultShape,False,False,False,,,,,False
+JacksonDatabind,46,False,testGenericSignature1195,True,False,True,,,1195,,False
+JacksonDatabind,47,False,testBrokenAnnotation,False,False,False,,,,,False
+JacksonDatabind,48,False,testVisibilityFeatures,False,False,False,,,,,False
+JacksonDatabind,49,False,testIssue1255,False,True,False,test method name,Issue1255,,,False
+JacksonDatabind,50,False,testObjectIds1261,False,False,True,,,1261,,False
+JacksonDatabind,51,False,testPolymorphicTypeViaCustom,False,False,False,,,,,False
+JacksonDatabind,52,False,testExternalTypeId,False,False,False,,,,,False
+JacksonDatabind,53,False,testMapRefinement,False,False,False,,,,,False
+JacksonDatabind,54,False,testEmpty1256,False,False,True,,,1256,,False
+JacksonDatabind,55,False,testEnumsWithJsonPropertyAsKey,False,False,False,,,,,False
+JacksonDatabind,56,False,testLocale,False,False,False,,,,,False
+JacksonDatabind,57,False,testRootBeans,True,False,False,,,,,False
+JacksonDatabind,58,False,testCauseOfThrowableIgnoral,True,False,False,,,,,True
+JacksonDatabind,59,False,testMapKeyRefinement1384,False,False,True,,,1384,,False
+JacksonDatabind,60,False,testWithCreatorAndJsonValue,False,False,False,,,,,False
+JacksonDatabind,61,False,testDefaultTypingWithLong,False,False,False,,,,,False
+JacksonDatabind,62,False,testUnmodifiable,False,False,False,,,,,False
+JacksonDatabind,63,False,testReferenceChainForInnerClass,False,False,False,,,,,False
+JacksonDatabind,64,False,testIssue1351,False,True,False,test method name,Issue1351,,,False
+JacksonDatabind,66,False,testCustomEnumKeySerializerWithPolymorphic,True,False,False,,,,,True
+JacksonDatabind,67,False,testCustomEnumValueAndKeyViaModifier,False,False,False,,,,,False
+JacksonDatabind,69,False,testConstructorChoice,False,False,False,,,,,False
+JacksonDatabind,70,False,testCaseInsensitiveUnwrap,True,False,False,,,,,False
+JacksonDatabind,71,False,testcharSequenceKeyMap,False,False,False,,,,,False
+JacksonDatabind,72,False,testIssue1501,False,True,False,test method name,Issue1501,,,False
+JacksonDatabind,73,False,testReadOnlyAndWriteOnly,False,False,False,,,,,False
+JacksonDatabind,74,False,testWithEmptyStringAsNullObject1533,True,False,True,,,1533,,True
+JacksonDatabind,75,False,testEnumPropertyAsNumber,False,False,False,,,,,False
+JacksonDatabind,76,False,testWithUnwrappedAndCreatorSingleParameterAtBeginning,False,False,False,,,,,False
+JacksonDatabind,77,False,testIssue1599,False,True,False,test method name,Issue1599,,,False
+JacksonDatabind,78,False,testIssue1599,False,True,False,test method name,Issue1599,,,False
+JacksonDatabind,79,False,testIssue1607,False,True,False,test method name,Issue1607,,,False
+JacksonDatabind,80,False,testBaseTypeId1616,True,False,True,,,1616,,False
+JacksonDatabind,81,False,testTypeCoercion1592,False,False,True,,,1592,,False
+JacksonDatabind,82,False,testIgnoreGetterNotSetter1595,False,False,True,,,1595,,False
+JacksonDatabind,83,False,testWeirdStringHandling,True,False,False,,,,,False
+JacksonDatabind,85,False,testFormatWithoutPattern,False,False,False,,,,,False
+JacksonDatabind,87,False,testDateUtilISO8601NoTimezoneNonDefault,False,False,False,,,,,False
+JacksonDatabind,88,False,testNestedTypeCheck1735,False,False,True,,,1735,,True
+JacksonDatabind,90,False,testDelegatingArray1804,False,False,True,,,1804,,False
+JacksonDatabind,91,False,testCachedSerialize,False,False,False,,,,,False
+JacksonDatabind,93,False,testJDKTypes1872,True,False,True,,,1872,,False
+JacksonDatabind,94,False,testC3P0Types,False,False,False,,,,,False
+JacksonDatabind,95,False,testCanonicalNames,True,False,False,,,,,True
+JacksonDatabind,96,False,testSnakeCaseWithOneArg,False,False,False,,,,,False
+JacksonDatabind,97,False,testPOJONodeCustomSer,False,False,False,,,,,True
+JacksonDatabind,98,False,testExample,True,False,False,,,,,False
+JacksonDatabind,99,False,testCanonicalNames,False,False,False,,,,,False
+JacksonDatabind,100,False,testBase64Text,True,False,False,,,,,False
+JacksonDatabind,101,False,testIssue2088UnwrappedFieldsAfterLastCreatorProp,False,True,False,test method name,Issue2088,,,False
+JacksonDatabind,102,False,testSqlDateConfigOverride,False,False,False,,,,,False
+JacksonDatabind,103,False,testLocationAddition,False,False,False,,,,,False
+JacksonDatabind,104,False,testDateISO8601_10k,False,False,False,,,,,False
+JacksonDatabind,105,False,testVoidDeser,False,False,False,,,,,False
+JacksonDatabind,106,False,testNumberOverflowLong,True,False,False,,,,,True
+JacksonDatabind,107,False,testWithDeserializationProblemHandler,False,False,False,,,,,False
+JacksonDatabind,108,False,testNullFromEOFWithParserAndReader,True,False,False,,,,,True
+JacksonDatabind,109,False,testBigIntegerAsPlainTest,False,False,False,,,,,False
+JacksonDatabind,110,False,testUnmodifiableListFromLinkedList,False,False,False,,,,,False
+JacksonDatabind,111,False,testNullWithinNested,False,False,False,,,,,True
+JacksonDatabind,112,False,testDeserializeBagOfStrings,False,False,False,,,,,False
+JacksonXml,1,False,testNestedUnwrappedLists180,False,False,True,,,180,,False
+JacksonXml,2,False,testMixedContent,False,False,False,,,,,False
+JacksonXml,3,False,testXmlAttributesWithNextTextValue,True,False,False,,,,,True
+JacksonXml,4,False,testDynamicRootName,False,False,False,,,,,False
+JacksonXml,5,False,testCopyWith,False,False,False,,,,,False
+Jsoup,1,True,createsStructureFromBodySnippet,False,False,False,,,,True,True
+Jsoup,2,True,handlesTextAfterData,False,False,False,,,,False,False
+Jsoup,3,True,testAppendRowToTable,True,False,False,,,,True,True
+Jsoup,4,True,escape,False,False,False,,,,False,False
+Jsoup,5,True,parsesQuiteRoughAttributes,True,False,False,,,,True,True
+Jsoup,6,True,testYahooArticle,True,False,False,,,,True,True
+Jsoup,7,True,testNormalisesStructure,True,False,False,,,,True,True
+Jsoup,8,True,parentlessToString,True,False,False,,,,True,True
+Jsoup,10,True,absHandlesRelativeQuery,True,False,False,,,,True,True
+Jsoup,11,True,notAll,True,False,False,,,,True,True
+Jsoup,12,True,testByAttributeRegexCombined,True,False,False,,,,False,False
+Jsoup,13,True,handlesAbsPrefixOnHasAttr,True,False,False,,,,True,True
+Jsoup,14,True,parsesUnterminatedTextarea,False,False,False,,,,True,False
+Jsoup,15,True,handlesDataOnlyTags,False,False,False,,,,False,False
+Jsoup,16,True,outerHtmlGeneration,True,False,False,,,,True,False
+Jsoup,18,True,handleCarriageReturnAsLineFeed,True,False,False,,,,True,True
+Jsoup,19,True,handlesCustomProtocols,False,False,False,,,,True,False
+Jsoup,20,True,discardsSpuriousByteOrderMark,True,False,False,,,,True,True
+Jsoup,21,True,handlesCommasInSelector,True,False,False,,,,True,True
+Jsoup,22,True,elementIsNotASiblingOfItself,True,False,False,,,,True,True
+Jsoup,23,True,letterDigitEntities,False,False,False,,,,False,False
+Jsoup,24,True,handlesQuotesInCommentsInScripts,False,False,False,,,,True,False
+Jsoup,26,True,handlesFramesets,True,False,False,,,,True,True
+Jsoup,27,True,testCharset,True,False,False,,,,True,True
+Jsoup,28,True,unescape,True,False,False,,,,True,True
+Jsoup,29,True,testTitles,True,False,False,,,,True,True
+Jsoup,31,False,handlesXmlDeclarationAsDeclaration,False,False,False,,,,,False
+Jsoup,32,False,testClonesClassnames,True,False,False,,,,,True
+Jsoup,33,False,handlesKnownEmptyBlocks,False,False,False,,,,,False
+Jsoup,34,False,nextIndexOfUnmatched,True,False,False,,,,,True
+Jsoup,35,False,handlesUnclosedAnchors,False,False,False,,,,,False
+Jsoup,36,False,shouldCorrectCharsetForDuplicateCharsetString,True,False,False,,,,,True
+Jsoup,37,False,testNotPretty,True,False,False,,,,,True
+Jsoup,38,False,convertsImageToImg,False,False,False,,,,,False
+Jsoup,39,False,discardsSpuriousByteOrderMarkWhenNoCharsetSet,True,False,False,,,,,True
+Jsoup,40,False,constructorValidationOkWithBlankName,True,False,False,,,,,True
+Jsoup,41,False,testHashAndEquals,True,False,False,,,,,True
+Jsoup,42,False,createsFormData,True,False,False,,,,,True
+Jsoup,43,False,testElementSiblingIndexSameContent,False,False,False,,,,,False
+Jsoup,44,False,testInvalidTableContents,False,False,False,,,,,False
+Jsoup,45,False,testReinsertionModeForThCelss,False,False,False,,,,,True
+Jsoup,46,False,testShiftJisRoundtrip,False,False,False,,,,,True
+Jsoup,47,False,escapesGtInXmlAttributesButNotInHtml,True,True,False,test code,/issues/528,,,True
+Jsoup,48,False,sameHeadersCombineWithComma,True,False,False,,,,,True
+Jsoup,49,False,appendMustCorrectlyMoveChildrenInsideOneParentElement,False,False,False,,,,,False
+Jsoup,50,False,supportsBOMinFiles,False,False,False,,,,,False
+Jsoup,51,False,testSupportsNonAsciiTags,False,False,False,,,,,False
+Jsoup,52,False,testMetaCharsetUpdateXmlNoCharset,False,False,False,,,,,False
+Jsoup,53,False,attributeWithBrackets,False,False,False,,,,,False
+Jsoup,54,False,handlesInvalidAttributeNames,True,False,False,,,,,True
+Jsoup,55,False,dropsSlashFromAttributeName,False,False,False,,,,,False
+Jsoup,57,False,testChainedRemoveAttributes,True,False,False,,,,,True
+Jsoup,58,False,testIsValidBodyHtml,True,False,False,,,,,True
+Jsoup,59,False,handlesControlCodeInAttributeName,True,False,False,,,,,True
+Jsoup,60,False,testParsesSingleQuoteInContains,True,False,False,,,,,True
+Jsoup,61,False,hasClassCaseInsensitive,True,False,False,,,,,True
+Jsoup,62,False,caseSensitiveParseTree,False,False,False,,,,,False
+Jsoup,63,False,selfClosingOnNonvoidIsError,False,False,False,,,,,False
+Jsoup,64,False,handlesKnownEmptyStyle,False,False,False,,,,,False
+Jsoup,65,False,testTemplateInsideTable,False,False,False,,,,,False
+Jsoup,66,False,testNextElementSiblingAfterClone,False,True,False,test code,/issues/951,,,False
+Jsoup,67,False,handlesDeepStack,False,True,False,test code,/issues/955,,,False
+Jsoup,68,False,testHandlesDeepSpans,True,False,False,,,,,True
+Jsoup,70,False,testKeepsPreTextAtDepth,False,False,False,,,,,False
+Jsoup,72,False,consumeToNonexistentEndWhenAtAnd,True,False,False,,,,,True
+Jsoup,73,False,namespacePreservation,False,True,False,test code,/issues/977,,,False
+Jsoup,74,False,testNormalizesInvisiblesInText,False,False,False,,,,,False
+Jsoup,75,False,booleanAttributeOutput,False,False,False,,,,,True
+Jsoup,76,False,preSkipsFirstNewline,False,False,False,,,,,False
+Jsoup,77,False,normalizesDiscordantTags,False,False,False,,,,,False
+Jsoup,78,False,handlesEmptyStreamDuringParseRead,True,False,False,,,,,True
+Jsoup,79,False,testLeadNodesHaveNoChildren,True,False,False,,,,,True
+Jsoup,80,False,handlesDodgyXmlDecl,True,False,False,,,,,True
+Jsoup,81,False,supportsXmlCharsetDeclaration,False,False,False,,,,,False
+Jsoup,82,False,fallbackToUtfIfCantEncode,False,False,False,,,,,False
+Jsoup,83,False,parsesQuiteRoughAttributes,False,False,False,,,,,False
+Jsoup,84,False,treatsUndeclaredNamespaceAsLocalName,True,False,False,,,,,True
+Jsoup,85,False,validatesKeysNotEmpty,True,False,False,,,,,True
+Jsoup,86,False,handlesLTinScript,True,True,False,test code,/issues/1139,,,True
+Jsoup,87,False,preservedCaseLinksCantNest,False,False,False,,,,,False
+Jsoup,88,False,booleanAttributesAreEmptyStringValues,True,False,False,,,,,False
+Jsoup,89,False,settersOnOrphanAttribute,True,False,False,,,,,True
+Jsoup,90,False,handlesHeaderEncodingOnRequest,True,False,False,,,,,True
+Jsoup,91,False,testBinaryThrowsExceptionWhenTypeIgnored,False,False,False,,,,,False
+Jsoup,92,False,retainsAttributesOfDifferentCaseIfSensitive,False,False,False,,,,,True
+Jsoup,93,False,createsFormData,True,False,False,,,,,True
+JxPath,1,False,testGetNode,False,False,False,,,,,False
+JxPath,2,False,testNodeSetReturn,False,False,False,,,,,False
+JxPath,3,False,testBadFactoryImplementation,True,False,False,,,,,False
+JxPath,4,False,testPreserveDOM,False,False,False,,,,,True
+JxPath,5,False,testUnionOfVariableAndNode,True,False,False,,,,,True
+JxPath,6,False,testIterateVariable,False,False,False,,,,,False
+JxPath,7,False,testNodeSetOperations,False,False,False,,,,,False
+JxPath,8,False,testNan,False,False,False,,,,,False
+JxPath,9,False,testNan,False,False,False,,,,,False
+JxPath,10,False,testEmptyNodeSetOperations,False,False,False,,,,,False
+JxPath,11,False,testNamespaceMapping,False,False,False,,,,,False
+JxPath,12,False,testElementDOM,False,False,False,,,,,False
+JxPath,13,False,testCreateAndSetAttributeDOM,True,False,False,,,,,True
+JxPath,14,False,testCoreFunctions,False,False,False,,,,,False
+JxPath,15,False,testUnion,False,False,False,,,,,False
+JxPath,16,False,testAxisFollowing,False,False,False,,,,,False
+JxPath,17,False,testAxisAttribute,False,False,False,,,,,False
+JxPath,18,False,testAxisAttribute,False,False,False,,,,,False
+JxPath,19,False,testIterateJDOM,False,False,False,,,,,False
+JxPath,20,False,testComplexOperationWithVariables,False,True,False,test class name,JXPath149,,,False
+JxPath,21,False,testMapValueEquality,False,True,False,test class name,JXPath151,,,False
+JxPath,22,False,testInnerEmptyNamespaceDOM,False,True,False,test class name,JXPath154,,,False
+Lang,1,True,TestLang747,True,True,False,test method name,Lang747,,True,True
+Lang,3,True,testStringCreateNumberEnsureNoPrecisionLoss,True,False,False,,,,True,True
+Lang,4,True,testLang882,True,True,False,test method name,Lang882,,True,True
+Lang,5,True,testLang865,True,True,False,test method name,Lang865,,True,True
+Lang,6,True,testEscapeSurrogatePairs,True,False,False,,,,True,True
+Lang,7,True,testCreateNumber,True,True,False,test code,LANG-521 | LANG-638 | LANG-693 | LANG-822,,True,True
+Lang,8,True,testCalendarTimezoneRespected,False,False,False,,,,False,False
+Lang,9,True,testLANG_832,False,True,False,test method name,LANG_832,,False,False
+Lang,10,True,testLANG_831,False,True,False,test method name,LANG_831,,False,False
+Lang,11,True,testLANG807,True,True,False,test method name,LANG807,,True,True
+Lang,12,True,testExceptions,True,False,False,,,,True,True
+Lang,13,True,testPrimitiveTypeClassSerialization,True,False,False,,,,True,True
+Lang,14,True,testEquals,True,False,False,,,,True,True
+Lang,15,True,testGetTypeArguments,True,False,False,,,,True,True
+Lang,16,True,testCreateNumber,True,True,False,test code,LANG-521 | LANG-638 | LANG-693,,True,True
+Lang,17,True,testLang720,False,True,False,test method name,Lang720,,True,False
+Lang,19,True,testUnfinishedEntity,True,False,False,,,,True,True
+Lang,20,True,testJoin_ArrayChar,True,False,False,,,,True,True
+Lang,21,True,testIsSameLocalTime_Cal,True,True,False,stack trace;test code,LANG-677,,True,True
+Lang,22,True,testReducedFactory_int_int,False,False,False,,,,True,False
+Lang,24,False,testIsNumber,True,True,False,stack trace;test code,LANG-521 | LANG-664,,,True
+Lang,26,False,testLang645,True,True,False,test method name,Lang645,,,True
+Lang,27,False,testCreateNumber,True,True,False,test code,LANG-521 | LANG-638,,,True
+Lang,28,False,testSupplementaryUnescaping,True,False,False,,,,,True
+Lang,29,False,testJavaVersionAsInt,True,False,False,,,,,True
+Lang,30,False,testContainsNone_CharArrayWithSupplementaryChars,True,False,False,,,,,True
+Lang,31,False,testContainsAnyCharArrayWithSupplementaryChars,True,False,False,,,,,True
+Lang,32,False,testReflectionObjectCycle,False,False,False,,,,,True
+Lang,33,False,testToClass_object,True,False,False,,,,,True
+Lang,34,False,testObjectCycle,False,False,False,,,,,False
+Lang,35,False,testLANG571,True,True,False,test method name,LANG571,,,True
+Lang,36,False,testCreateNumber,True,True,False,test code,LANG-521,,,True
+Lang,37,False,testJira567,True,False,True,,,567,,True
+Lang,38,False,testLang538,True,True,False,test method name,Lang538,,,True
+Lang,39,False,testReplace_StringStringArrayStringArray,True,True,False,test code,LANG-552,,,True
+Lang,40,False,testContainsIgnoreCase_LocaleIndependence,True,False,False,,,,,True
+Lang,41,False,test_getShortClassName_Class,True,True,False,test code,LANG-535,,,True
+Lang,42,False,testEscapeHtmlHighUnicode,True,False,False,,,,,True
+Lang,43,False,testEscapedQuote_LANG_477,True,True,False,test method name,LANG_477,,,True
+Lang,44,False,testLang457,True,True,False,test method name,Lang457,,,True
+Lang,45,False,testAbbreviate,True,False,False,,,,,True
+Lang,46,False,testEscapeJavaWithSlash,True,False,False,,,,,True
+Lang,47,False,testLang412Left,True,True,False,test method name,Lang412,,,True
+Lang,49,False,testReduce,True,False,False,,,,,True
+Lang,50,False,test_changeDefault_Locale_DateInstance,True,False,False,,,,,True
+Lang,51,False,test_toBoolean_String,True,False,False,,,,,True
+Lang,52,False,testEscapeJavaScript,False,False,False,,,,,False
+Lang,53,False,testRoundLang346,False,True,False,test method name,Lang346,,,True
+Lang,54,False,testLang328,True,True,False,test method name,Lang328,,,True
+Lang,55,False,testLang315,True,True,False,test method name,Lang315,,,True
+Lang,57,False,testAvailableLocaleSet,True,False,False,,,,,True
+Lang,58,False,testLang300,True,True,False,test method name,Lang300,,,True
+Lang,59,False,testLang299,True,True,False,test method name,Lang299,,,True
+Lang,60,False,testLang295,True,True,False,test method name,Lang295,,,True
+Lang,61,False,testIndexOfLang294,True,True,False,test method name,Lang294,,,True
+Lang,62,False,testNumberOverflow,False,False,False,,,,,True
+Lang,63,False,testJiraLang281,True,True,False,test method name,Lang281,,,True
+Lang,64,False,testCompareTo_otherEnumType,True,False,False,,,,,True
+Lang,65,False,testTruncateLang59,False,True,False,test method name,Lang59,,,True
+Math,1,True,testDigitLimitConstructor,True,True,False,test code,MATH-996,,True,True
+Math,2,True,testMath1021,False,True,False,test method name,Math1021,,True,False
+Math,3,True,testLinearCombinationWithSingleElementArray,True,False,False,,,,True,True
+Math,4,True,testIntersectionNotIntersecting,True,False,False,,,,True,True
+Math,5,True,testReciprocalZero,True,False,False,,,,True,True
+Math,6,True,testTrivial,False,True,False,test code,MATH-949,,True,True
+Math,7,True,testEventsScheduling,True,False,False,,,,True,False
+Math,8,True,testIssue942,True,True,False,test method name,Issue942,,True,True
+Math,9,True,testRevert,True,False,False,,,,True,True
+Math,10,True,testAtan2SpecialCases,True,False,False,,,,True,False
+Math,11,True,testUnivariateDistribution,True,False,False,,,,True,True
+Math,13,True,testLargeSample,True,False,False,,,,True,True
+Math,14,True,testLargeSample,True,False,False,,,,True,True
+Math,15,True,testMath904,True,True,False,test method name,Math904,,True,True
+Math,16,True,testMath905LargePositive,True,True,False,test method name,Math905,,True,True
+Math,17,True,testMultiply,True,False,False,,,,True,True
+Math,18,True,testFitAccuracyDependsOnBoundary,False,False,False,,,,True,False
+Math,19,True,testBoundaryRangeTooLarge,False,False,False,,,,True,True
+Math,20,True,testMath864,False,True,False,test method name,Math864,,False,False
+Math,21,True,testMath789,True,True,False,test method name,Math789,,True,True
+Math,22,False,testIsSupportLowerBoundInclusive,True,False,False,,,,,True
+Math,23,False,testKeepInitIfBest,False,False,False,,,,,True
+Math,24,False,testMath855,False,True,False,test method name,Math855,,,True
+Math,25,False,testMath844,False,True,False,test method name,Math844,,,False
+Math,26,False,testIntegerOverflow,False,False,False,,,,,True
+Math,27,False,testMath835,True,True,False,test code;test method name,MATH-835 | Math835,,,True
+Math,28,False,testMath828Cycle,False,True,False,test method name,Math828,,,True
+Math,29,False,testEbeDivideMixedTypes,True,False,False,,,,,True
+Math,30,False,testBigDataSet,False,False,False,,,,,False
+Math,31,False,testMath718,True,True,False,test method name,Math718,,,True
+Math,32,False,testIssue780,True,True,False,test method name,Issue780,,,True
+Math,33,False,testMath781,False,True,False,test method name,Math781,,,False
+Math,34,False,testIterator,True,False,False,,,,,True
+Math,35,False,testChromosomeListConstructorTooLow,True,False,False,,,,,True
+Math,36,False,testFloatValueForLargeNumeratorAndDenominator,True,False,False,,,,,True
+Math,37,False,testTanhInf,True,False,False,,,,,True
+Math,38,False,testConstrainedRosenWithMoreInterpolationPoints,True,False,False,,,,,True
+Math,39,False,testTooLargeFirstStep,True,False,False,,,,,False
+Math,40,False,testIssue716,True,True,False,test method name,Issue716,,,True
+Math,41,False,testEvaluateArraySegmentWeighted,True,False,False,,,,,True
+Math,42,False,testMath713NegativeVariable,False,True,False,test method name,Math713,,,False
+Math,43,False,testOverrideMeanWithMathClass,True,False,False,,,,,True
+Math,44,False,testIssue695,True,True,False,test method name,Issue695,,,True
+Math,45,False,testMath679,True,True,False,test method name,Math679,,,True
+Math,46,False,testAtanI,False,False,False,,,,,False
+Math,47,False,testAtanI,True,False,False,,,,,True
+Math,48,False,testIssue631,True,True,False,test method name,Issue631,,,True
+Math,49,False,testConcurrentModification,True,False,False,,,,,True
+Math,50,False,testIssue631,False,True,False,test method name,Issue631,,,False
+Math,51,False,testIssue631,True,True,False,test method name,Issue631,,,True
+Math,52,False,testIssue639,True,True,False,test method name,Issue639,,,True
+Math,53,False,testAddNaN,True,False,False,,,,,True
+Math,54,False,testIssue567,True,True,False,test method name,Issue567,,,True
+Math,55,False,testCrossProductCancellation,True,False,False,,,,,True
+Math,56,False,testIterationConsistency,True,False,False,,,,,True
+Math,57,False,testSmallDistances,False,False,False,,,,,True
+Math,58,False,testMath519,True,True,False,test method name,Math519,,,True
+Math,59,False,testMinMaxFloat,True,False,False,,,,,True
+Math,60,False,testExtremeValues,True,True,False,test code,MATH-364,,,True
+Math,61,False,testMean,True,False,False,,,,,True
+Math,62,False,testQuinticMin,True,False,False,,,,,True
+Math,63,False,testArrayEquals,True,False,False,,,,,True
+Math,64,False,testMinpackJennrichSampson,False,False,False,,,,,False
+Math,65,False,testCircleFitting,True,False,False,,,,,False
+Math,66,False,testQuinticMin,True,False,False,,,,,True
+Math,67,False,testQuinticMin,True,False,False,,,,,True
+Math,68,False,testMinpackJennrichSampson,False,False,False,,,,,True
+Math,69,False,testPValueNearZero,True,True,False,test code,MATH-371,,,True
+Math,70,False,testMath369,True,True,False,test method name,Math369,,,True
+Math,71,False,testMissedEndEvent,True,False,False,,,,,False
+Math,72,False,testRootEndpoints,True,False,False,,,,,True
+Math,73,False,testBadEndpoints,True,False,False,,,,,True
+Math,74,False,polynomial,True,False,False,,,,,False
+Math,75,False,testPcts,True,True,False,test code,MATH-329,,,True
+Math,76,False,testMath320A,True,True,False,test method name,Math320,,,True
+Math,77,False,testBasicFunctions,True,False,False,,,,,True
+Math,78,False,closeEvents,True,False,False,,,,,True
+Math,79,False,testPerformClusterAnalysisDegenerate,False,False,False,,,,,False
+Math,80,False,testMathpbx02,False,False,False,,,,,False
+Math,81,False,testMath308,True,True,False,test method name,Math308,,,True
+Math,82,False,testMath288,False,True,False,test method name,Math288,,,False
+Math,83,False,testMath286,False,True,False,test method name,Math286,,,False
+Math,84,False,testMinimizeMaximize,False,False,False,,,,,False
+Math,85,False,testMath280,True,True,False,test method name,Math280,,,True
+Math,86,False,testMath274,True,True,False,test method name,Math274,,,True
+Math,87,False,testSingleVariableAndConstraint,False,False,False,,,,,False
+Math,88,False,testMath272,False,True,False,test method name,Math272,,,True
+Math,89,False,testAddNonComparable,True,False,False,,,,,True
+Math,90,False,testAddNonComparable,True,False,False,,,,,True
+Math,91,False,testCompareTo,True,False,False,,,,,True
+Math,92,False,testBinomialCoefficientLarge,True,False,False,,,,,True
+Math,93,False,testFactorial,True,False,False,,,,,True
+Math,94,False,testGcd,True,False,False,,,,,True
+Math,95,False,testSmallDegreesOfFreedom,False,False,False,,,,,False
+Math,96,False,testMath221,False,True,False,test method name,Math221,,,False
+Math,97,False,testRootEndpoints,True,False,False,,,,,True
+Math,98,False,testMath209,True,True,False,test method name,Math209,,,True
+Math,99,False,testGcd,True,False,False,,,,,True
+Math,100,False,testBoundParameters,True,False,False,,,,,True
+Math,101,False,testForgottenImaginaryCharacter,True,False,False,,,,,True
+Math,102,False,testChiSquareLargeTestStatistic,True,False,False,,,,,False
+Math,103,False,testExtremeValues,True,False,False,,,,,True
+Math,105,False,testSSENonNegative,True,False,False,,,,,True
+Math,106,False,testParseProperInvalidMinus,True,False,False,,,,,False
+Mockito,1,False,should_capture_arguments_when_args_count_does_NOT_match,True,False,False,,,,,True
+Mockito,2,False,should_throw_friendly_reminder_exception_when_duration_is_negative,True,False,False,,,,,True
+Mockito,3,False,should_capture_varargs_as_vararg,True,False,False,,,,,True
+Mockito,4,False,can_use_print_mock_name_even_when_mock_bogus_default_answer_and_when_reporting_no_more_interaction_wanted_in_order,True,False,False,,,,,True
+Mockito,5,False,pure_mockito_should_not_depend_JUnit,False,False,False,,,,,False
+Mockito,6,False,shouldNotAcceptNullInAllAnyPrimitiveWrapperMatchers,True,False,False,,,,,False
+Mockito,7,False,discoverDeepMockingOfGenerics,False,False,False,,,,,False
+Mockito,8,False,typeVariable_of_self_type,False,False,False,,,,,False
+Mockito,9,False,abstractMethodStubbed,True,False,False,,,,,False
+Mockito,10,False,should_not_raise_a_mockito_exception_about_serialization_when_accessing_deep_stub,True,False,False,,,,,False
+Mockito,11,False,equals_should_return_true_when_equal,True,False,False,,,,,True
+Mockito,12,False,shouldDealWithNestedGenerics,True,False,False,,,,,True
+Mockito,13,False,shouldAllowVerifyingWhenOtherMockCallIsInTheSameLine,False,False,False,,,,,False
+Mockito,14,False,shouldAllowVerifyingWhenOtherMockCallIsInTheSameLine,True,False,False,,,,,True
+Mockito,15,False,shouldInjectUsingPropertySetterIfAvailable,False,False,False,,,,,False
+Mockito,16,False,shouldAllowStubbingMocksConfiguredWithRETURNS_MOCKS,True,False,False,,,,,False
+Mockito,17,False,shouldBeSerializeAndHaveExtraInterfaces,True,False,False,,,,,True
+Mockito,18,False,should_return_empty_iterable,True,False,False,,,,,True
+Mockito,19,False,shouldInsertFieldWithCorrectNameWhenMultipleTypesAvailable,False,False,False,,,,,False
+Mockito,20,False,should_spy_inner_class,False,False,False,,,,,False
+Mockito,21,False,creates_instances_of_inner_classes,True,False,False,,,,,True
+Mockito,22,False,shouldKnowIfObjectsAreEqual,True,False,False,,,,,True
+Mockito,23,False,should_serialize_and_deserialize_mock_created_by_deep_stubs,False,False,False,,,,,True
+Mockito,24,False,should_return_zero_if_mock_is_compared_to_itself,True,False,False,,,,,True
+Mockito,25,False,will_return_default_value_on_non_mockable_nested_generic,False,False,False,,,,,False
+Mockito,27,False,listener,False,False,False,,,,,True
+Mockito,28,False,mock_should_be_injected_once_and_in_the_best_matching_type,False,False,False,,,,,False
+Mockito,29,False,shouldNotThrowNPEWhenNullPassedToSame,True,False,False,,,,,True
+Mockito,30,False,shouldPrintTheParametersOnSmartNullPointerExceptionMessage,True,False,False,,,,,False
+Mockito,31,False,shouldPrintTheParametersWhenCallingAMethodWithArgs,False,False,False,,,,,False
+Mockito,32,False,shouldPrintNiceName,False,False,False,,,,,False
+Mockito,33,False,shouldStubbingWork,False,False,False,,,,,False
+Mockito,34,False,shouldMatchCaptureArgumentsWhenArgsCountDoesNOTMatch,True,False,False,,,,,True
+Mockito,35,False,shouldNotThrowNPEWhenIntPassed,True,False,False,,,,,False
+Mockito,36,False,shouldScreamWhenCallingRealMethodOnInterface,True,False,False,,,,,True
+Mockito,37,False,shouldFailWhenCallingRealMethodOnIterface,True,False,False,,,,,True
+Mockito,38,False,shouldWorkFineWhenGivenArgIsNull,True,False,False,,,,,True
+Time,1,True,testConstructorEx7_TypeArray_intArray,True,False,False,,,,True,True
+Time,2,True,testWith_baseAndArgHaveNoRange,True,False,False,,,,True,True
+Time,3,True,testAddYears_int_dstOverlapWinter_addZero,True,False,False,,,,False,True
+Time,4,True,testWith3,True,False,False,,,,True,True
+Time,5,True,testNormalizedStandard_periodType_months1,True,False,False,,,,True,True
+Time,6,True,test_cutoverPreZero,True,False,False,,,,True,True
+Time,7,True,testParseInto_monthDay_feb29_newYork_startOfYear,True,False,False,,,,True,True
+Time,8,True,testForOffsetHoursMinutes_int_int,True,False,False,,,,True,True
+Time,9,True,testForOffsetHoursMinutes_int_int,True,False,False,,,,True,True
+Time,10,True,testFactory_daysBetween_RPartial_MonthDay,True,False,False,,,,True,True
+Time,12,True,testFactory_fromDateFields_beforeYearZero1,True,False,False,,,,True,True
+Time,13,True,testFormatStandard_negative,False,False,False,,,,True,False
+Time,14,True,testPlusMonths_int_negativeFromLeap,True,False,False,,,,True,True
+Time,15,True,testSafeMultiplyLongInt,True,False,False,,,,True,True
+Time,16,True,testParseInto_monthOnly_baseStartYear,True,False,False,,,,True,True
+Time,17,True,testBug3476684_adjustOffset,True,True,False,test method name,3476684 | Bug3476684,,True,True
+Time,18,True,testLeapYearRulesConstruction,True,False,False,,,,True,True
+Time,19,True,testDateTimeCreation_london,False,False,False,,,,True,False
+Time,20,True,test_printParseZoneDawsonCreek,False,False,False,,,,True,True
+Time,22,True,testToPeriod_fixedZone,False,False,False,,,,False,False
+Time,23,True,testForID_String_old,False,False,False,,,,True,False
+Time,24,True,testParseLocalDate_weekyear_month_week_2010,False,False,False,,,,True,True
+Time,25,True,test_DateTime_constructor_Moscow_Autumn,False,False,False,,,,True,True
+Time,26,True,testWithSecondOfMinuteInDstChange,False,False,False,,,,True,False
+Time,27,True,testBug2495455,True,True,False,test method name,2495455 | Bug2495455,,False,False

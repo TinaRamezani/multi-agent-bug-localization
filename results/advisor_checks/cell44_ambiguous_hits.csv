@@ -1,0 +1,622 @@
+configuration,run,bug,rank,file,method,status,detail
+SA,hard_run1,Cli-14,1,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+SA,hard_run1,Cli-14,2,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+SA,hard_run1,Closure-7,1,ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+SA,hard_run1,Compress-25,2,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+SA,hard_run1,Jsoup-15,1,TreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+SA,hard_run1,Lang-8,1,FastDatePrinter.java,TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+SA,hard_run1,Lang-8,3,FastDatePrinter.java,appendTo,ambiguous-same-name,"21 methods named appendTo in FastDatePrinter.java, 1 changed"
+SA,hard_run1,Time-3,1,ZonedChronology.java,add,near-miss (other file),method name is faulty in another file
+SA,hard_run2,Cli-14,1,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+SA,hard_run2,Closure-7,1,ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+SA,hard_run2,Closure-39,1,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+SA,hard_run2,Compress-3,1,ArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+SA,hard_run2,Compress-3,2,ArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+SA,hard_run2,Compress-3,3,ArchiveOutputStream.java,closeArchiveEntry,near-miss (other file),method name is faulty in another file
+SA,hard_run2,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+SA,hard_run2,Jsoup-15,1,TreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+SA,hard_run2,Lang-8,1,FastDatePrinter.java,FastDatePrinter.TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+SA,hard_run2,Time-3,1,ZonedChronology.java,ZonedDurationField.add,near-miss (other file),method name is faulty in another file
+SA,hard_run2,Time-27,1,PeriodFormatterBuilder.java,toFormatter,ambiguous-same-name,"2 methods named toFormatter in PeriodFormatterBuilder.java, 1 changed"
+SA,hard_run3,Cli-14,1,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+SA,hard_run3,Closure-7,1,ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+SA,hard_run3,Compress-3,1,ArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+SA,hard_run3,Compress-3,2,ArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+SA,hard_run3,Compress-3,3,ArchiveOutputStream.java,closeArchiveEntry,near-miss (other file),method name is faulty in another file
+SA,hard_run3,Compress-25,2,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+SA,hard_run3,JacksonCore-1,3,NumberInput.java,parseBigDecimal,ambiguous-same-name,"3 methods named parseBigDecimal in NumberInput.java, 2 changed"
+SA,hard_run3,Jsoup-15,1,TreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+SA,hard_run3,Lang-8,1,FastDatePrinter.java,TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+SA,hard_run3,Lang-8,3,FastDatePrinter.java,appendTo,ambiguous-same-name,"21 methods named appendTo in FastDatePrinter.java, 1 changed"
+SA,hard_run3,Time-3,1,ZonedChronology.java,add,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run1,Cli-14,1,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run1,Cli-14,2,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run1,Closure-7,1,ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+SA-sameFiles,same_ma_run1,Closure-10,1,NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+SA-sameFiles,same_ma_run1,Closure-39,1,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run1,Compress-3,2,ArArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run1,Compress-3,3,ArArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run1,Compress-3,4,ArArchiveOutputStream.java,closeArchiveEntry,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run1,Compress-3,5,ZipArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run1,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+SA-sameFiles,same_ma_run1,Jsoup-15,1,TreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+SA-sameFiles,same_ma_run1,Lang-8,1,FastDatePrinter.java,FastDatePrinter$TimeZoneNameRule.appendTo,ambiguous-same-name,"21 methods named appendTo in FastDatePrinter.java, 1 changed"
+SA-sameFiles,same_ma_run1,Time-3,1,ZonedChronology.java,ZonedChronology.ZonedDurationField.add,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run1,Time-22,1,BasePeriod.java,BasePeriod,ambiguous-same-name,"10 methods named BasePeriod in BasePeriod.java, 1 changed"
+SA-sameFiles,same_ma_run2,Cli-14,1,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run2,Closure-7,1,ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+SA-sameFiles,same_ma_run2,Closure-10,1,NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+SA-sameFiles,same_ma_run2,Closure-39,1,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run2,Compress-3,1,ArArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run2,Compress-3,2,ArArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run2,Compress-3,3,ArArchiveOutputStream.java,closeArchiveEntry,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run2,Compress-3,4,ZipArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run2,Compress-3,5,ArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run2,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+SA-sameFiles,same_ma_run2,Jsoup-15,1,TreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+SA-sameFiles,same_ma_run2,Lang-8,1,FastDatePrinter.java,appendTo,ambiguous-same-name,"21 methods named appendTo in FastDatePrinter.java, 1 changed"
+SA-sameFiles,same_ma_run2,Time-3,1,ZonedChronology.java,add,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run2,Time-22,1,BasePeriod.java,BasePeriod,ambiguous-same-name,"10 methods named BasePeriod in BasePeriod.java, 1 changed"
+SA-sameFiles,same_ma_run3,Cli-14,1,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run3,Cli-14,2,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run3,Closure-7,1,ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+SA-sameFiles,same_ma_run3,Closure-10,1,NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+SA-sameFiles,same_ma_run3,Closure-39,1,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+SA-sameFiles,same_ma_run3,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+SA-sameFiles,same_ma_run3,Jsoup-15,1,TreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+SA-sameFiles,same_ma_run3,Lang-8,1,FastDatePrinter.java,appendTo,ambiguous-same-name,"21 methods named appendTo in FastDatePrinter.java, 1 changed"
+SA-sameFiles,same_ma_run3,Time-3,1,ZonedChronology.java,ZonedDurationField.add,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run,Closure-7,1,src/com/google/javascript/jscomp/type/ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+MA-hyp,ma_run,Closure-10,1,src/com/google/javascript/jscomp/NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+MA-hyp,ma_run,Closure-39,1,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run,Closure-39,2,RecordType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run,Compress-3,2,ArArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run,Compress-3,3,ArArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+MA-hyp,ma_run,Jsoup-15,1,TreeBuilderState.java,InBody.process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+MA-hyp,ma_run,Lang-8,1,src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,FastDatePrinter.TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+MA-hyp,ma_run,Time-3,1,ZonedChronology.java,"ZonedDurationField.add(long, int)",near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run,Time-3,2,ZonedChronology.java,"ZonedDurationField.add(long, long)",near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run,Time-22,1,BasePeriod.java,BasePeriod(long),resolved-correct,parameter types identify 1 changed method(s)
+MA-hyp,ma_run2,Cli-14,2,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run2,Cli-14,3,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run2,Closure-4,2,FunctionType.java,resolveInternal,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run2,Closure-7,1,ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+MA-hyp,ma_run2,Closure-10,1,src/com/google/javascript/jscomp/NodeUtil.java,"mayBeString(Node, boolean)",resolved-correct,parameter types identify 1 changed method(s)
+MA-hyp,ma_run2,Closure-39,1,RecordType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run2,Closure-39,2,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run2,Compress-3,1,ArArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run2,Compress-3,2,ArArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run2,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+MA-hyp,ma_run2,JacksonCore-1,3,com/fasterxml/jackson/core/io/NumberInput.java,parseBigDecimal,ambiguous-same-name,"3 methods named parseBigDecimal in NumberInput.java, 2 changed"
+MA-hyp,ma_run2,Jsoup-15,1,TreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+MA-hyp,ma_run2,Lang-8,1,FastDatePrinter.java,TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+MA-hyp,ma_run2,Time-3,1,org/joda/time/chrono/ZonedChronology.java,"ZonedChronology$ZonedDurationField.add(long, int)",near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run2,Time-3,2,org/joda/time/chrono/ZonedChronology.java,"ZonedChronology$ZonedDurationField.add(long, long)",near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run2,Time-22,1,org/joda/time/base/BasePeriod.java,BasePeriod(long),resolved-correct,parameter types identify 1 changed method(s)
+MA-hyp,ma_run2,Time-22,2,org/joda/time/base/BasePeriod.java,"BasePeriod(long, PeriodType, Chronology)",resolved-wrong,parameter types identify method(s) that were not changed
+MA-hyp,ma_run3,Cli-14,2,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run3,Cli-14,3,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run3,Closure-10,1,src/com/google/javascript/jscomp/NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+MA-hyp,ma_run3,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+MA-hyp,ma_run3,Jsoup-15,1,TreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+MA-hyp,ma_run3,Lang-8,1,FastDatePrinter.java,FastDatePrinter.TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+MA-hyp,ma_run3,Time-3,1,ZonedChronology.java,"ZonedDurationField.add(long, int)",near-miss (other file),method name is faulty in another file
+MA-hyp,ma_run3,Time-3,2,ZonedChronology.java,"ZonedDurationField.add(long, long)",near-miss (other file),method name is faulty in another file
+MA-coop,ma_run,Closure-7,1,src/com/google/javascript/jscomp/type/ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+MA-coop,ma_run,Closure-10,1,src/com/google/javascript/jscomp/NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+MA-coop,ma_run,Closure-39,1,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+MA-coop,ma_run,Compress-3,1,ArArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+MA-coop,ma_run,Compress-3,2,ArArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+MA-coop,ma_run,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+MA-coop,ma_run,Lang-8,1,src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,FastDatePrinter.TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+MA-coop,ma_run,Time-3,1,ZonedChronology.java,add,near-miss (other file),method name is faulty in another file
+MA-coop,ma_run,Time-22,1,BasePeriod.java,BasePeriod,ambiguous-same-name,"10 methods named BasePeriod in BasePeriod.java, 1 changed"
+MA-coop,ma_run2,Cli-14,2,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+MA-coop,ma_run2,Cli-14,3,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+MA-coop,ma_run2,Closure-4,1,FunctionType.java,resolveInternal,near-miss (other file),method name is faulty in another file
+MA-coop,ma_run2,Closure-7,1,ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+MA-coop,ma_run2,Closure-10,1,src/com/google/javascript/jscomp/NodeUtil.java,"mayBeString(Node, boolean)",resolved-correct,parameter types identify 1 changed method(s)
+MA-coop,ma_run2,Closure-39,1,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+MA-coop,ma_run2,Compress-3,1,ArArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+MA-coop,ma_run2,Compress-3,2,ArArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+MA-coop,ma_run2,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+MA-coop,ma_run2,Jsoup-15,1,TreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+MA-coop,ma_run2,Lang-8,1,FastDatePrinter.java,TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+MA-coop,ma_run2,Time-3,1,org/joda/time/chrono/ZonedChronology.java,"ZonedChronology$ZonedDurationField.add(long, int)",near-miss (other file),method name is faulty in another file
+MA-coop,ma_run2,Time-3,2,org/joda/time/chrono/ZonedChronology.java,"ZonedChronology$ZonedDurationField.add(long, long)",near-miss (other file),method name is faulty in another file
+MA-coop,ma_run2,Time-22,1,org/joda/time/base/BasePeriod.java,BasePeriod,ambiguous-same-name,"10 methods named BasePeriod in BasePeriod.java, 1 changed"
+MA-coop,ma_run3,Cli-14,2,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+MA-coop,ma_run3,Cli-14,3,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+MA-coop,ma_run3,Closure-10,1,src/com/google/javascript/jscomp/NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+MA-coop,ma_run3,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+MA-coop,ma_run3,Jsoup-15,1,TreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+MA-coop,ma_run3,Lang-8,1,FastDatePrinter.java,appendTo,ambiguous-same-name,"21 methods named appendTo in FastDatePrinter.java, 1 changed"
+MA-coop,ma_run3,Time-3,1,ZonedChronology.java,"ZonedDurationField.add(long, int)",near-miss (other file),method name is faulty in another file
+MA-coop,ma_run3,Time-3,2,ZonedChronology.java,"ZonedDurationField.add(long, long)",near-miss (other file),method name is faulty in another file
+MA-debate,ma_run,Cli-14,2,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run,Cli-14,3,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run,Cli-15,2,CommandLineImpl.java,getValues,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run,Closure-7,1,src/com/google/javascript/jscomp/type/ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+MA-debate,ma_run,Closure-10,1,src/com/google/javascript/jscomp/NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+MA-debate,ma_run,Closure-39,1,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run,Compress-3,1,ArArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run,Compress-3,2,ArArchiveOutputStream.java,closeArchiveEntry,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run,Compress-3,4,ArArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+MA-debate,ma_run,Lang-8,1,src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,FastDatePrinter.TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+MA-debate,ma_run,Time-3,1,ZonedChronology.java,add,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run,Time-22,1,BasePeriod.java,BasePeriod,ambiguous-same-name,"10 methods named BasePeriod in BasePeriod.java, 1 changed"
+MA-debate,ma_run2,Cli-14,2,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run2,Cli-14,3,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run2,Cli-15,2,src/java/org/apache/commons/cli2/commandline/CommandLineImpl.java,getValues,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run2,Closure-4,2,FunctionType.java,resolveInternal,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run2,Closure-7,1,ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+MA-debate,ma_run2,Closure-10,1,src/com/google/javascript/jscomp/NodeUtil.java,"mayBeString(Node, boolean)",resolved-correct,parameter types identify 1 changed method(s)
+MA-debate,ma_run2,Closure-39,1,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run2,Compress-3,1,ArArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run2,Compress-3,2,ArArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run2,Compress-25,3,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+MA-debate,ma_run2,Jsoup-15,1,TreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+MA-debate,ma_run2,Lang-8,1,FastDatePrinter.java,TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+MA-debate,ma_run2,Time-3,1,org/joda/time/chrono/ZonedChronology.java,"ZonedChronology$ZonedDurationField.add(long, int)",near-miss (other file),method name is faulty in another file
+MA-debate,ma_run2,Time-3,2,org/joda/time/chrono/ZonedChronology.java,"ZonedChronology$ZonedDurationField.add(long, long)",near-miss (other file),method name is faulty in another file
+MA-debate,ma_run2,Time-22,1,org/joda/time/base/BasePeriod.java,BasePeriod,ambiguous-same-name,"10 methods named BasePeriod in BasePeriod.java, 1 changed"
+MA-debate,ma_run3,Cli-14,2,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run3,Cli-14,3,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run3,Cli-15,2,CommandLineImpl.java,getValues,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run3,Closure-4,3,FunctionType.java,resolveInternal,near-miss (other file),method name is faulty in another file
+MA-debate,ma_run3,Closure-10,1,src/com/google/javascript/jscomp/NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+MA-debate,ma_run3,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+MA-debate,ma_run3,Jsoup-15,1,TreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+MA-debate,ma_run3,Lang-8,2,FastDatePrinter.java,appendTo,ambiguous-same-name,"21 methods named appendTo in FastDatePrinter.java, 1 changed"
+MA-debate,ma_run3,Time-3,1,ZonedChronology.java,"ZonedDurationField.add(long, int)",near-miss (other file),method name is faulty in another file
+MA-debate,ma_run3,Time-3,2,ZonedChronology.java,"ZonedDurationField.add(long, long)",near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Chart-15,3,PiePlot3D.java,initialise,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Cli-9,2,PosixParser.java,checkRequiredOptions,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Cli-9,3,GnuParser.java,checkRequiredOptions,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Cli-14,1,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Cli-14,2,ParentImpl.java,validate,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Cli-14,3,DefaultOption.java,validate,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Cli-14,5,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Cli-15,1,DefaultingCommandLine.java,getValues,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Closure-7,1,ChainableReverseAbstractInterpreter.java,RestrictByOneTypeOfResultVisitor.caseObjectType,resolved-correct,class RestrictByOneTypeOfResultVisitor identify 1 changed method(s)
+gpt-oss SA (51),gptoss_sa_run1,Closure-10,1,NodeUtil.java,"mayBeString(Node n, boolean recurse)",resolved-correct,parameter types identify 1 changed method(s)
+gpt-oss SA (51),gptoss_sa_run1,Closure-10,2,NodeUtil.java,mayBeString(Node n),resolved-wrong,parameter types identify method(s) that were not changed
+gpt-oss SA (51),gptoss_sa_run1,Closure-39,1,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Closure-39,3,RecordType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Compress-3,1,ZipArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Compress-3,3,JarArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Compress-3,4,ArArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Compress-3,5,CpioArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+gpt-oss SA (51),gptoss_sa_run1,JacksonCore-1,5,NumberInput.java,parseBigDecimal,ambiguous-same-name,"3 methods named parseBigDecimal in NumberInput.java, 2 changed"
+gpt-oss SA (51),gptoss_sa_run1,Lang-8,3,FastDatePrinter.java,appendTo,ambiguous-same-name,"21 methods named appendTo in FastDatePrinter.java, 1 changed"
+gpt-oss SA (51),gptoss_sa_run1,Lang-8,4,FastDatePrinter.java,TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+gpt-oss SA (51),gptoss_sa_run1,Time-3,3,BasicYearDateTimeField.java,add,near-miss (other file),method name is faulty in another file
+gpt-oss SA (51),gptoss_sa_run1,Time-22,1,BasePeriod.java,BasePeriod(long duration),resolved-correct,parameter types identify 1 changed method(s)
+gpt-oss SA (51),gptoss_sa_run1,Time-22,2,BasePeriod.java,"BasePeriod(long duration, PeriodType type, Chronology chrono)",resolved-wrong,parameter types identify method(s) that were not changed
+gpt-oss SA (51),gptoss_sa_run1,Time-27,4,PeriodFormatterBuilder.java,"toFormatter(List<Object>, boolean, boolean)",resolved-correct,parameter types identify 1 changed method(s)
+gpt-oss team (51) MA-coop,gptoss_ma_run1,Cli-14,2,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-coop,gptoss_ma_run1,Cli-14,3,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-coop,gptoss_ma_run1,Cli-15,1,CommandLineImpl.java,getValues,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-coop,gptoss_ma_run1,Closure-7,1,ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+gpt-oss team (51) MA-coop,gptoss_ma_run1,Compress-3,1,ZipArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-coop,gptoss_ma_run1,Compress-3,2,JarArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-coop,gptoss_ma_run1,Compress-3,4,ArArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-coop,gptoss_ma_run1,Compress-3,5,CpioArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-coop,gptoss_ma_run1,Lang-8,1,FastDatePrinter.java,TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+gpt-oss team (51) MA-coop,gptoss_ma_run1,Time-3,2,BasicYearDateTimeField.java,add,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-coop,gptoss_ma_run1,Time-22,1,BasePeriod.java,BasePeriod(long duration),resolved-correct,parameter types identify 1 changed method(s)
+gpt-oss team (51) MA-debate,gptoss_ma_run1,Cli-14,2,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-debate,gptoss_ma_run1,Cli-14,3,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-debate,gptoss_ma_run1,Cli-15,2,CommandLineImpl.java,getValues,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-debate,gptoss_ma_run1,Closure-7,1,ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+gpt-oss team (51) MA-debate,gptoss_ma_run1,Closure-7,3,ChainableReverseAbstractInterpreter.java,RestrictByOneTypeOfResultVisitor.caseObjectType,resolved-correct,class RestrictByOneTypeOfResultVisitor identify 1 changed method(s)
+gpt-oss team (51) MA-debate,gptoss_ma_run1,Closure-10,1,NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+gpt-oss team (51) MA-debate,gptoss_ma_run1,Closure-39,2,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-debate,gptoss_ma_run1,Compress-3,3,ZipArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-debate,gptoss_ma_run1,Compress-3,4,ArArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-debate,gptoss_ma_run1,Compress-3,5,ZipArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+gpt-oss team (51) MA-debate,gptoss_ma_run1,JacksonCore-1,3,NumberInput.java,parseBigDecimal,ambiguous-same-name,"3 methods named parseBigDecimal in NumberInput.java, 2 changed"
+gpt-oss team (51) MA-debate,gptoss_ma_run1,Lang-8,2,FastDatePrinter.java,TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+gpt-oss team (51) MA-debate,gptoss_ma_run1,Time-22,1,BasePeriod.java,BasePeriod(long duration),resolved-correct,parameter types identify 1 changed method(s)
+mixed team MA-coop,mixed_ma_run1,Cli-14,2,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+mixed team MA-coop,mixed_ma_run1,Cli-14,3,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+mixed team MA-coop,mixed_ma_run1,Closure-7,1,ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+mixed team MA-coop,mixed_ma_run1,Closure-7,2,ChainableReverseAbstractInterpreter.java,RestrictByOneTypeOfResultVisitor.caseObjectType,resolved-correct,class RestrictByOneTypeOfResultVisitor identify 1 changed method(s)
+mixed team MA-coop,mixed_ma_run1,Closure-7,4,ChainableReverseAbstractInterpreter.java,RestrictByOneTypeOfResultVisitor.caseObjectType,resolved-correct,class RestrictByOneTypeOfResultVisitor identify 1 changed method(s)
+mixed team MA-coop,mixed_ma_run1,Closure-10,1,NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+mixed team MA-coop,mixed_ma_run1,Closure-39,3,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+mixed team MA-coop,mixed_ma_run1,Closure-39,4,RecordType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+mixed team MA-coop,mixed_ma_run1,Compress-3,2,ZipArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+mixed team MA-coop,mixed_ma_run1,Compress-3,3,CpioArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+mixed team MA-coop,mixed_ma_run1,Compress-3,5,ZipArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+mixed team MA-coop,mixed_ma_run1,Jsoup-15,2,TreeBuilder.java,process,near-miss (other file),method name is faulty in another file
+mixed team MA-coop,mixed_ma_run1,Lang-8,1,FastDatePrinter.java,TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+mixed team MA-coop,mixed_ma_run1,Time-3,2,ZonedChronology.java,add,near-miss (other file),method name is faulty in another file
+mixed team MA-coop,mixed_ma_run1,Time-22,2,BasePeriod.java,BasePeriod(long duration),resolved-correct,parameter types identify 1 changed method(s)
+mixed team MA-debate,mixed_ma_run1,Cli-14,2,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+mixed team MA-debate,mixed_ma_run1,Cli-14,3,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+mixed team MA-debate,mixed_ma_run1,Cli-14,4,ParentImpl.java,validate,near-miss (other file),method name is faulty in another file
+mixed team MA-debate,mixed_ma_run1,Cli-14,5,DefaultOption.java,validate,near-miss (other file),method name is faulty in another file
+mixed team MA-debate,mixed_ma_run1,Cli-15,4,CommandLineImpl.java,getValues,near-miss (other file),method name is faulty in another file
+mixed team MA-debate,mixed_ma_run1,Closure-7,1,ChainableReverseAbstractInterpreter.java,RestrictByOneTypeOfResultVisitor.caseObjectType,resolved-correct,class RestrictByOneTypeOfResultVisitor identify 1 changed method(s)
+mixed team MA-debate,mixed_ma_run1,Closure-7,4,ChainableReverseAbstractInterpreter.java,caseObjectType (outer),ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+mixed team MA-debate,mixed_ma_run1,Closure-10,1,NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+mixed team MA-debate,mixed_ma_run1,Closure-39,1,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+mixed team MA-debate,mixed_ma_run1,Compress-3,2,CpioArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+mixed team MA-debate,mixed_ma_run1,Compress-25,2,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+mixed team MA-debate,mixed_ma_run1,Lang-8,1,FastDatePrinter.java,TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+mixed team MA-debate,mixed_ma_run1,Time-3,1,ZonedChronology.java,add,near-miss (other file),method name is faulty in another file
+mixed team MA-debate,mixed_ma_run1,Time-22,4,BasePeriod.java,BasePeriod,ambiguous-same-name,"10 methods named BasePeriod in BasePeriod.java, 1 changed"
+critic replay MA-debate,critic_replay_gpt_oss_120b,Cli-14,2,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+critic replay MA-debate,critic_replay_gpt_oss_120b,Cli-14,3,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+critic replay MA-debate,critic_replay_gpt_oss_120b,Cli-14,4,DefaultOption.java,validate,near-miss (other file),method name is faulty in another file
+critic replay MA-debate,critic_replay_gpt_oss_120b,Cli-15,2,CommandLineImpl.java,getValues,near-miss (other file),method name is faulty in another file
+critic replay MA-debate,critic_replay_gpt_oss_120b,Closure-7,1,src/com/google/javascript/jscomp/type/ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+critic replay MA-debate,critic_replay_gpt_oss_120b,Closure-10,1,src/com/google/javascript/jscomp/NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+critic replay MA-debate,critic_replay_gpt_oss_120b,Closure-39,1,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+critic replay MA-debate,critic_replay_gpt_oss_120b,Compress-3,1,ZipArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+critic replay MA-debate,critic_replay_gpt_oss_120b,Compress-3,2,ZipArchiveOutputStream.java,closeArchiveEntry,near-miss (other file),method name is faulty in another file
+critic replay MA-debate,critic_replay_gpt_oss_120b,Compress-3,3,ZipArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+critic replay MA-debate,critic_replay_gpt_oss_120b,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+critic replay MA-debate,critic_replay_gpt_oss_120b,Lang-8,1,src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,FastDatePrinter.TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+critic replay MA-debate,critic_replay_gpt_oss_120b,Time-3,1,ZonedChronology.java,add,near-miss (other file),method name is faulty in another file
+critic replay MA-debate,critic_replay_gpt_oss_120b,Time-22,1,BasePeriod.java,BasePeriod,ambiguous-same-name,"10 methods named BasePeriod in BasePeriod.java, 1 changed"
+Gemini team run 1 MA-debate,ma_run,Cli-14,2,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+Gemini team run 1 MA-debate,ma_run,Cli-14,3,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+Gemini team run 1 MA-debate,ma_run,Cli-15,2,CommandLineImpl.java,getValues,near-miss (other file),method name is faulty in another file
+Gemini team run 1 MA-debate,ma_run,Closure-7,1,src/com/google/javascript/jscomp/type/ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+Gemini team run 1 MA-debate,ma_run,Closure-10,1,src/com/google/javascript/jscomp/NodeUtil.java,mayBeString,ambiguous-same-name,"2 methods named mayBeString in NodeUtil.java, 1 changed"
+Gemini team run 1 MA-debate,ma_run,Closure-39,1,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+Gemini team run 1 MA-debate,ma_run,Compress-3,1,ArArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+Gemini team run 1 MA-debate,ma_run,Compress-3,2,ArArchiveOutputStream.java,closeArchiveEntry,near-miss (other file),method name is faulty in another file
+Gemini team run 1 MA-debate,ma_run,Compress-3,4,ArArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+Gemini team run 1 MA-debate,ma_run,Compress-25,1,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+Gemini team run 1 MA-debate,ma_run,Lang-8,1,src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,FastDatePrinter.TimeZoneNameRule.appendTo,resolved-correct,class TimeZoneNameRule identify 1 changed method(s)
+Gemini team run 1 MA-debate,ma_run,Time-3,1,ZonedChronology.java,add,near-miss (other file),method name is faulty in another file
+Gemini team run 1 MA-debate,ma_run,Time-22,1,BasePeriod.java,BasePeriod,ambiguous-same-name,"10 methods named BasePeriod in BasePeriod.java, 1 changed"
+rep SA,ext_gptoss_sa_run1,Closure-61,1,src/com/google/javascript/jscomp/NodeUtil.java,functionCallHasSideEffects,ambiguous-same-name,"2 methods named functionCallHasSideEffects in NodeUtil.java, 1 changed"
+rep SA,ext_gptoss_sa_run1,Closure-61,2,src/com/google/javascript/jscomp/NodeUtil.java,functionCallHasSideEffects,ambiguous-same-name,"2 methods named functionCallHasSideEffects in NodeUtil.java, 1 changed"
+rep SA,ext_gptoss_sa_run1,Closure-86,1,src/com/google/javascript/jscomp/NodeUtil.java,evaluatesToLocalValue,ambiguous-same-name,"2 methods named evaluatesToLocalValue in NodeUtil.java, 1 changed"
+rep SA,ext_gptoss_sa_run1,Closure-106,2,JsDocInfoParser.java,recordBlockDescription,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run1,Closure-137,1,MakeDeclaredNamesUnique.java,ContextualRenameInverter.visit,resolved-correct,class ContextualRenameInverter identify 1 changed method(s)
+rep SA,ext_gptoss_sa_run1,JacksonDatabind-4,1,ObjectArrayDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run1,JacksonDatabind-4,2,CollectionDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run1,JacksonDatabind-8,1,CreatorCollector.java,verifyNonDup,ambiguous-same-name,"2 methods named verifyNonDup in CreatorCollector.java, 1 changed"
+rep SA,ext_gptoss_sa_run1,JacksonDatabind-28,1,JsonNodeDeserializer.java,ObjectDeserializer.deserialize,resolved-correct,class ObjectDeserializer identify 1 changed method(s)
+rep SA,ext_gptoss_sa_run1,JacksonDatabind-28,5,JsonNodeDeserializer.java,deserialize,ambiguous-same-name,"3 methods named deserialize in JsonNodeDeserializer.java, 1 changed"
+rep SA,ext_gptoss_sa_run1,JacksonDatabind-57,3,ObjectMapper.java,readValues,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run1,JacksonDatabind-71,2,StdKeyDeserializer.java,forType,ambiguous-same-name,"2 methods named forType in StdKeyDeserializer.java, 1 changed"
+rep SA,ext_gptoss_sa_run1,JacksonDatabind-107,3,AsArrayTypeDeserializer.java,_findDeserializer,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run1,Jsoup-49,2,Node.java,addChildren,ambiguous-same-name,"2 methods named addChildren in Node.java, 1 changed"
+rep SA,ext_gptoss_sa_run1,Jsoup-65,1,HtmlTreeBuilderState.java,InTable.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep SA,ext_gptoss_sa_run1,Jsoup-65,3,HtmlTreeBuilderState.java,InBody.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep SA,ext_gptoss_sa_run1,JxPath-3,1,JXPathContextReferenceImpl.java,createPath,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run1,JxPath-9,1,CoreOperationCompare.java,"equal(Object, Object)",resolved-correct,parameter types identify 1 changed method(s)
+rep SA,ext_gptoss_sa_run1,JxPath-9,2,CoreOperationCompare.java,"equal(EvalContext, Expression, Expression)",resolved-wrong,parameter types identify method(s) that were not changed
+rep SA,ext_gptoss_sa_run1,JxPath-15,4,src/java/org/apache/commons/jxpath/ri/axes/NodeSetContext.java,setPosition,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run1,JxPath-22,2,DOMNodePointer.java,getNamespaceURI(Node),resolved-correct,parameter types identify 1 changed method(s)
+rep SA,ext_gptoss_sa_run1,JxPath-22,3,DOMNodePointer.java,getNamespaceURI,ambiguous-same-name,"3 methods named getNamespaceURI in DOMNodePointer.java, 1 changed"
+rep SA,ext_gptoss_sa_run1,Lang-52,1,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep SA,ext_gptoss_sa_run1,Lang-52,2,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep SA,ext_gptoss_sa_run1,Math-74,1,src/main/java/org/apache/commons/math/ode/nonstiff/AdamsMoultonIntegrator.java,integrate,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run1,Math-79,5,MathUtils.java,distance,ambiguous-same-name,"2 methods named distance in MathUtils.java, 1 changed"
+rep SA,ext_gptoss_sa_run1,Math-106,3,FractionFormat.java,parse,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run1,Mockito-15,4,TypeBasedCandidateFilter.java,filterCandidate,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run1,Mockito-15,5,NameBasedCandidateFilter.java,filterCandidate,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run2,Closure-86,1,NodeUtil.java,evaluatesToLocalValue,ambiguous-same-name,"2 methods named evaluatesToLocalValue in NodeUtil.java, 1 changed"
+rep SA,ext_gptoss_sa_run2,Closure-95,5,TypedScopeCreator.java,defineSlot,ambiguous-same-name,"2 methods named defineSlot in TypedScopeCreator.java, 1 changed"
+rep SA,ext_gptoss_sa_run2,Closure-137,1,src/com/google/javascript/jscomp/MakeDeclaredNamesUnique.java,ContextualRenameInverter.visit,resolved-correct,class ContextualRenameInverter identify 1 changed method(s)
+rep SA,ext_gptoss_sa_run2,JacksonDatabind-4,1,CollectionDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run2,JacksonDatabind-4,2,ObjectArrayDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run2,JacksonDatabind-7,1,TokenBufferDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run2,JacksonDatabind-7,4,StdDelegatingDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run2,JacksonDatabind-8,3,CreatorCollector.java,verifyNonDup,ambiguous-same-name,"2 methods named verifyNonDup in CreatorCollector.java, 1 changed"
+rep SA,ext_gptoss_sa_run2,JacksonDatabind-28,1,JsonNodeDeserializer.java,ObjectDeserializer.deserialize,resolved-correct,class ObjectDeserializer identify 1 changed method(s)
+rep SA,ext_gptoss_sa_run2,JacksonDatabind-28,4,JsonNodeDeserializer.java,deserialize,ambiguous-same-name,"3 methods named deserialize in JsonNodeDeserializer.java, 1 changed"
+rep SA,ext_gptoss_sa_run2,JacksonDatabind-57,2,ObjectReader.java,readValues(InputStream src),resolved-wrong,parameter types identify method(s) that were not changed
+rep SA,ext_gptoss_sa_run2,JacksonDatabind-71,1,StdKeyDeserializer.java,forType,ambiguous-same-name,"2 methods named forType in StdKeyDeserializer.java, 1 changed"
+rep SA,ext_gptoss_sa_run2,JacksonDatabind-81,5,AnnotationIntrospector.java,refineSerializationType,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run2,JacksonDatabind-100,1,TextNode.java,getBinaryValue,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run2,Jsoup-49,2,Node.java,addChildren,ambiguous-same-name,"2 methods named addChildren in Node.java, 1 changed"
+rep SA,ext_gptoss_sa_run2,Jsoup-65,2,HtmlTreeBuilderState.java,InTable.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep SA,ext_gptoss_sa_run2,Jsoup-65,3,HtmlTreeBuilderState.java,InBody.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep SA,ext_gptoss_sa_run2,JxPath-3,1,JXPathContextReferenceImpl.java,createPath,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run2,JxPath-3,2,NodePointer.java,createPath,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run2,JxPath-9,2,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep SA,ext_gptoss_sa_run2,JxPath-15,3,src/java/org/apache/commons/jxpath/ri/axes/NodeSetContext.java,setPosition,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run2,JxPath-22,1,DOMNodePointer.java,getNamespaceURI,ambiguous-same-name,"3 methods named getNamespaceURI in DOMNodePointer.java, 1 changed"
+rep SA,ext_gptoss_sa_run2,Lang-52,1,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep SA,ext_gptoss_sa_run2,Lang-52,2,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep SA,ext_gptoss_sa_run2,Math-74,1,AdamsMoultonIntegrator.java,integrate,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run3,Closure-86,1,NodeUtil.java,evaluatesToLocalValue,ambiguous-same-name,"2 methods named evaluatesToLocalValue in NodeUtil.java, 1 changed"
+rep SA,ext_gptoss_sa_run3,Closure-89,5,src/com/google/javascript/jscomp/CollapseProperties.java,canCollapseUnannotatedChildNames,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run3,Closure-102,5,src/com/google/javascript/jscomp/CompilerRunner.java,process,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run3,Closure-137,1,src/com/google/javascript/jscomp/MakeDeclaredNamesUnique.java,ContextualRenameInverter.visit,resolved-correct,class ContextualRenameInverter identify 1 changed method(s)
+rep SA,ext_gptoss_sa_run3,JacksonDatabind-4,1,src/main/java/com/fasterxml/jackson/databind/deser/std/ArrayDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run3,JacksonDatabind-8,3,CreatorCollector.java,verifyNonDup,ambiguous-same-name,"2 methods named verifyNonDup in CreatorCollector.java, 1 changed"
+rep SA,ext_gptoss_sa_run3,JacksonDatabind-15,2,BasicSerializerFactory.java,findConvertingSerializer,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run3,JacksonDatabind-28,2,JsonNodeDeserializer.java,ObjectDeserializer.deserialize,resolved-correct,class ObjectDeserializer identify 1 changed method(s)
+rep SA,ext_gptoss_sa_run3,JacksonDatabind-57,1,ObjectReader.java,readValues(InputStream src),resolved-wrong,parameter types identify method(s) that were not changed
+rep SA,ext_gptoss_sa_run3,JacksonDatabind-71,1,StdKeyDeserializer.java,forType,ambiguous-same-name,"2 methods named forType in StdKeyDeserializer.java, 1 changed"
+rep SA,ext_gptoss_sa_run3,JacksonDatabind-100,1,TextNode.java,getBinaryValue,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run3,Jsoup-49,2,Node.java,addChildren,ambiguous-same-name,"2 methods named addChildren in Node.java, 1 changed"
+rep SA,ext_gptoss_sa_run3,Jsoup-65,1,HtmlTreeBuilderState.java,InBody.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep SA,ext_gptoss_sa_run3,Jsoup-65,2,HtmlTreeBuilderState.java,InTable.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep SA,ext_gptoss_sa_run3,JxPath-3,1,JXPathContext.java,createPath,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run3,JxPath-9,1,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep SA,ext_gptoss_sa_run3,JxPath-9,2,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep SA,ext_gptoss_sa_run3,JxPath-22,1,DOMNodePointer.java,getNamespaceURI(Node node),resolved-correct,parameter types identify 1 changed method(s)
+rep SA,ext_gptoss_sa_run3,JxPath-22,2,DOMNodePointer.java,getNamespaceURI(),resolved-wrong,0 parameters identify method(s) that were not changed
+rep SA,ext_gptoss_sa_run3,Lang-52,1,StringEscapeUtils.java,"escapeJavaStyleString(Writer out, String str, boolean escapeSingleQuote)",resolved-correct,parameter types identify 1 changed method(s)
+rep SA,ext_gptoss_sa_run3,Lang-52,2,StringEscapeUtils.java,"escapeJavaStyleString(String str, boolean escapeSingleQuotes)",resolved-wrong,parameter types identify method(s) that were not changed
+rep SA,ext_gptoss_sa_run3,Math-74,1,AdamsMoultonIntegrator.java,integrate,near-miss (other file),method name is faulty in another file
+rep SA,ext_gptoss_sa_run3,Math-83,5,SimplexTableau.java,getBasicRow,ambiguous-same-name,"2 methods named getBasicRow in SimplexTableau.java, 1 changed"
+rep SA,ext_gptoss_sa_run3,Mockito-15,5,TypeBasedCandidateFilter.java,filterCandidate,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run1,Closure-61,1,src/com/google/javascript/jscomp/NodeUtil.java,functionCallHasSideEffects,ambiguous-same-name,"2 methods named functionCallHasSideEffects in NodeUtil.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run1,Closure-86,1,src/com/google/javascript/jscomp/NodeUtil.java,evaluatesToLocalValue,ambiguous-same-name,"2 methods named evaluatesToLocalValue in NodeUtil.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run1,Closure-102,5,src/com/google/javascript/jscomp/OptimizeArgumentsArray.java,process,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run1,Closure-137,1,src/com/google/javascript/jscomp/MakeDeclaredNamesUnique.java,ContextualRenameInverter.visit,resolved-correct,class ContextualRenameInverter identify 1 changed method(s)
+rep SA-sameFiles,same_ext_gptoss_run1,JacksonDatabind-4,1,CollectionDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run1,JacksonDatabind-4,2,ObjectArrayDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run1,JacksonDatabind-8,2,CreatorCollector.java,verifyNonDup,ambiguous-same-name,"2 methods named verifyNonDup in CreatorCollector.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run1,JacksonDatabind-28,1,JsonNodeDeserializer.java,ObjectDeserializer.deserialize,resolved-correct,class ObjectDeserializer identify 1 changed method(s)
+rep SA-sameFiles,same_ext_gptoss_run1,JacksonDatabind-28,2,BeanDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run1,JacksonDatabind-47,5,JacksonAnnotationIntrospector.java,refineSerializationType,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run1,JacksonDatabind-57,4,ObjectReader.java,readValues,ambiguous-same-name,"12 methods named readValues in ObjectReader.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run1,JacksonDatabind-71,1,StdKeyDeserializer.java,forType,ambiguous-same-name,"2 methods named forType in StdKeyDeserializer.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run1,JacksonDatabind-100,1,TextNode.java,getBinaryValue,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run1,JacksonXml-5,5,XmlSerializerProvider.java,XmlSerializerProvider,ambiguous-same-name,"3 methods named XmlSerializerProvider in XmlSerializerProvider.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run1,Jsoup-49,2,Node.java,addChildren,ambiguous-same-name,"2 methods named addChildren in Node.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run1,Jsoup-65,4,HtmlTreeBuilderState.java,InBody.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep SA-sameFiles,same_ext_gptoss_run1,JxPath-3,1,JXPathContextReferenceImpl.java,createPath,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run1,JxPath-9,1,CoreOperationCompare.java,"equal(Object, Object)",resolved-correct,parameter types identify 1 changed method(s)
+rep SA-sameFiles,same_ext_gptoss_run1,JxPath-9,2,CoreOperationCompare.java,"equal(EvalContext, Expression, Expression)",resolved-wrong,parameter types identify method(s) that were not changed
+rep SA-sameFiles,same_ext_gptoss_run1,JxPath-22,2,DOMNodePointer.java,getNamespaceURI,ambiguous-same-name,"3 methods named getNamespaceURI in DOMNodePointer.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run1,JxPath-22,3,DOMNodePointer.java,getNamespaceURI(Node),resolved-correct,parameter types identify 1 changed method(s)
+rep SA-sameFiles,same_ext_gptoss_run1,Lang-52,1,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run1,Lang-52,2,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run1,Math-74,1,AdamsMoultonIntegrator.java,integrate,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run1,Mockito-15,4,TypeBasedCandidateFilter.java,filterCandidate,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run1,Mockito-15,5,NameBasedCandidateFilter.java,filterCandidate,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run2,Closure-41,5,FunctionTypeBuilder.java,inferParameterTypes,ambiguous-same-name,"2 methods named inferParameterTypes in FunctionTypeBuilder.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,Closure-61,1,src/com/google/javascript/jscomp/NodeUtil.java,functionCallHasSideEffects,ambiguous-same-name,"2 methods named functionCallHasSideEffects in NodeUtil.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,Closure-61,5,src/com/google/javascript/jscomp/NodeUtil.java,functionCallHasSideEffects,ambiguous-same-name,"2 methods named functionCallHasSideEffects in NodeUtil.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,Closure-86,1,src/com/google/javascript/jscomp/NodeUtil.java,evaluatesToLocalValue,ambiguous-same-name,"2 methods named evaluatesToLocalValue in NodeUtil.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,Closure-95,2,TypedScopeCreator.java,defineSlot,ambiguous-same-name,"2 methods named defineSlot in TypedScopeCreator.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,Closure-137,1,MakeDeclaredNamesUnique.java,ContextualRenameInverter.visit,resolved-correct,class ContextualRenameInverter identify 1 changed method(s)
+rep SA-sameFiles,same_ext_gptoss_run2,JacksonDatabind-4,1,ObjectArrayDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run2,JacksonDatabind-4,4,CollectionDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run2,JacksonDatabind-7,3,TokenBufferDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run2,JacksonDatabind-7,4,StdDelegatingDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run2,JacksonDatabind-8,1,CreatorCollector.java,verifyNonDup,ambiguous-same-name,"2 methods named verifyNonDup in CreatorCollector.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,JacksonDatabind-28,1,JsonNodeDeserializer.java,ObjectDeserializer.deserialize,resolved-correct,class ObjectDeserializer identify 1 changed method(s)
+rep SA-sameFiles,same_ext_gptoss_run2,JacksonDatabind-28,2,JsonNodeDeserializer.java,deserialize,ambiguous-same-name,"3 methods named deserialize in JsonNodeDeserializer.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,JacksonDatabind-57,1,ObjectReader.java,readValues,ambiguous-same-name,"12 methods named readValues in ObjectReader.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,JacksonDatabind-71,2,StdKeyDeserializer.java,forType,ambiguous-same-name,"2 methods named forType in StdKeyDeserializer.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,JacksonDatabind-100,1,TextNode.java,getBinaryValue,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run2,Jsoup-49,2,Node.java,addChildren,ambiguous-same-name,"2 methods named addChildren in Node.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,Jsoup-52,5,Node.java,outerHtmlHead,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run2,Jsoup-65,3,HtmlTreeBuilderState.java,InBody.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,Jsoup-65,5,HtmlTreeBuilderState.java,InTable.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,JxPath-3,1,JXPathContextReferenceImpl.java,createPath,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run2,JxPath-3,2,NodePointer.java,createPath,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run2,JxPath-3,3,BeanPointer.java,createPath,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run2,JxPath-3,4,NullPointer.java,createPath,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run2,JxPath-9,1,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,JxPath-9,2,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,JxPath-9,5,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,JxPath-22,1,DOMNodePointer.java,getNamespaceURI(Node node),resolved-correct,parameter types identify 1 changed method(s)
+rep SA-sameFiles,same_ext_gptoss_run2,JxPath-22,2,DOMNodePointer.java,getNamespaceURI(),resolved-wrong,0 parameters identify method(s) that were not changed
+rep SA-sameFiles,same_ext_gptoss_run2,Lang-52,1,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,Lang-52,2,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run2,Math-74,5,AdamsMoultonIntegrator.java,integrate,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run2,Mockito-15,3,TypeBasedCandidateFilter.java,filterCandidate,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run2,Mockito-15,4,NameBasedCandidateFilter.java,filterCandidate,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run3,Closure-61,1,src/com/google/javascript/jscomp/NodeUtil.java,functionCallHasSideEffects,ambiguous-same-name,"2 methods named functionCallHasSideEffects in NodeUtil.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run3,Closure-86,1,src/com/google/javascript/jscomp/NodeUtil.java,evaluatesToLocalValue,ambiguous-same-name,"2 methods named evaluatesToLocalValue in NodeUtil.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run3,Closure-86,2,src/com/google/javascript/jscomp/NodeUtil.java,evaluatesToLocalValue,ambiguous-same-name,"2 methods named evaluatesToLocalValue in NodeUtil.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run3,Closure-89,1,Name.java,canCollapseUnannotatedChildNames,near-miss (inner class given as file),faulty in GlobalNamespace
+rep SA-sameFiles,same_ext_gptoss_run3,Closure-137,1,src/com/google/javascript/jscomp/MakeDeclaredNamesUnique.java,ContextualRenameInverter.visit,resolved-correct,class ContextualRenameInverter identify 1 changed method(s)
+rep SA-sameFiles,same_ext_gptoss_run3,JacksonDatabind-4,1,ObjectArrayDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run3,JacksonDatabind-4,4,CollectionDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run3,JacksonDatabind-7,3,TokenBufferDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run3,JacksonDatabind-7,4,StdDelegatingDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run3,JacksonDatabind-8,1,CreatorCollector.java,verifyNonDup,ambiguous-same-name,"2 methods named verifyNonDup in CreatorCollector.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run3,JacksonDatabind-15,5,UnknownSerializer.java,serialize,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run3,JacksonDatabind-28,1,JsonNodeDeserializer.java,ObjectDeserializer.deserialize,resolved-correct,class ObjectDeserializer identify 1 changed method(s)
+rep SA-sameFiles,same_ext_gptoss_run3,JacksonDatabind-28,4,JsonNodeDeserializer.java,deserialize,ambiguous-same-name,"3 methods named deserialize in JsonNodeDeserializer.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run3,JacksonDatabind-57,4,ObjectReader.java,readValues(InputStream),resolved-wrong,parameter types identify method(s) that were not changed
+rep SA-sameFiles,same_ext_gptoss_run3,JacksonDatabind-71,1,StdKeyDeserializer.java,forType,ambiguous-same-name,"2 methods named forType in StdKeyDeserializer.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run3,JacksonDatabind-112,2,CollectionDeserializer.java,createContextual,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run3,JacksonXml-5,1,XmlSerializerProvider.java,XmlSerializerProvider(XmlSerializerProvider src),resolved-correct,parameter types identify 1 changed method(s)
+rep SA-sameFiles,same_ext_gptoss_run3,Jsoup-49,1,Node.java,"addChildren(int index, Node... children)",resolved-correct,parameter types identify 1 changed method(s)
+rep SA-sameFiles,same_ext_gptoss_run3,Jsoup-65,3,HtmlTreeBuilderState.java,InBody.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep SA-sameFiles,same_ext_gptoss_run3,JxPath-3,2,JXPathContextReferenceImpl.java,createPath,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run3,JxPath-3,4,NodePointer.java,createPath,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run3,JxPath-3,5,BeanPointer.java,createPath,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run3,JxPath-9,1,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run3,JxPath-9,2,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run3,JxPath-9,3,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run3,JxPath-22,1,DOMNodePointer.java,getNamespaceURI,ambiguous-same-name,"3 methods named getNamespaceURI in DOMNodePointer.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run3,JxPath-22,2,DOMNodePointer.java,getNamespaceURI(Node),resolved-correct,parameter types identify 1 changed method(s)
+rep SA-sameFiles,same_ext_gptoss_run3,JxPath-22,5,DOMNodePointer.java,getNamespaceURI(String),resolved-wrong,parameter types identify method(s) that were not changed
+rep SA-sameFiles,same_ext_gptoss_run3,Lang-52,1,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run3,Lang-52,2,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep SA-sameFiles,same_ext_gptoss_run3,Math-74,2,AdamsMoultonIntegrator.java,integrate,near-miss (other file),method name is faulty in another file
+rep SA-sameFiles,same_ext_gptoss_run3,Mockito-15,5,src/org/mockito/internal/configuration/injection/TypeBasedCandidateFilter.java,filterCandidate,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run1,Closure-61,1,NodeUtil.java,functionCallHasSideEffects,ambiguous-same-name,"2 methods named functionCallHasSideEffects in NodeUtil.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run1,Closure-86,1,NodeUtil.java,evaluatesToLocalValue,ambiguous-same-name,"2 methods named evaluatesToLocalValue in NodeUtil.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run1,Closure-95,2,TypedScopeCreator.java,defineSlot,ambiguous-same-name,"2 methods named defineSlot in TypedScopeCreator.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run1,Closure-137,3,MakeDeclaredNamesUnique.java,visit,ambiguous-same-name,"2 methods named visit in MakeDeclaredNamesUnique.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run1,Closure-137,5,ContextualRenameInverter.java,visit,near-miss (inner class given as file),faulty in MakeDeclaredNamesUnique
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-4,1,ObjectArrayDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-4,4,CollectionDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-7,3,TokenBufferDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-7,4,StdDelegatingDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-8,4,CreatorCollector.java,verifyNonDup,ambiguous-same-name,"2 methods named verifyNonDup in CreatorCollector.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-12,5,BeanDeserializerBase.java,isCachable,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-25,5,BeanDeserializerFactory.java,modifyTypeByAnnotation,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-28,1,JsonNodeDeserializer.java,ObjectDeserializer.deserialize,resolved-correct,class ObjectDeserializer identify 1 changed method(s)
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-28,2,JsonNodeDeserializer.java,deserialize,ambiguous-same-name,"3 methods named deserialize in JsonNodeDeserializer.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-28,3,BeanDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-57,2,ObjectReader.java,readValues(Reader src),resolved-wrong,parameter types identify method(s) that were not changed
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-57,3,ObjectReader.java,readValues(String json),resolved-wrong,parameter types identify method(s) that were not changed
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-71,1,StdKeyDeserializer.java,forType,ambiguous-same-name,"2 methods named forType in StdKeyDeserializer.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run1,JacksonDatabind-100,1,TextNode.java,getBinaryValue,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run1,Jsoup-49,3,Node.java,addChildren,ambiguous-same-name,"2 methods named addChildren in Node.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run1,Jsoup-49,5,Node.java,addChildren,ambiguous-same-name,"2 methods named addChildren in Node.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run1,Jsoup-65,3,HtmlTreeBuilderState.java,InBody.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep MA-coop,ext_gptoss_ma_run1,JxPath-3,2,JXPathContextReferenceImpl.java,createPath,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run1,JxPath-9,1,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run1,JxPath-22,1,DOMNodePointer.java,getNamespaceURI,ambiguous-same-name,"3 methods named getNamespaceURI in DOMNodePointer.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run1,Lang-52,1,StringEscapeUtils.java,"escapeJavaStyleString(Writer, String, boolean)",resolved-correct,parameter types identify 1 changed method(s)
+rep MA-coop,ext_gptoss_ma_run1,Lang-52,2,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run1,Math-74,5,AdamsMoultonIntegrator.java,integrate,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run1,Math-106,2,FractionFormat.java,parse,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run2,Closure-61,1,NodeUtil.java,functionCallHasSideEffects,ambiguous-same-name,"2 methods named functionCallHasSideEffects in NodeUtil.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run2,Closure-86,1,NodeUtil.java,evaluatesToLocalValue,ambiguous-same-name,"2 methods named evaluatesToLocalValue in NodeUtil.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run2,Closure-95,2,TypedScopeCreator.java,defineSlot,ambiguous-same-name,"2 methods named defineSlot in TypedScopeCreator.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run2,Closure-102,4,PhaseOptimizer.java,process,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run2,Closure-137,3,MakeDeclaredNamesUnique.java,visit,ambiguous-same-name,"2 methods named visit in MakeDeclaredNamesUnique.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run2,JacksonDatabind-4,3,ObjectArrayDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run2,JacksonDatabind-4,4,CollectionDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run2,JacksonDatabind-7,4,StdDelegatingDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run2,JacksonDatabind-8,2,CreatorCollector.java,verifyNonDup,ambiguous-same-name,"2 methods named verifyNonDup in CreatorCollector.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run2,JacksonDatabind-28,1,JsonNodeDeserializer.java,ObjectDeserializer.deserialize,resolved-correct,class ObjectDeserializer identify 1 changed method(s)
+rep MA-coop,ext_gptoss_ma_run2,JacksonDatabind-28,3,BeanDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run2,JacksonDatabind-57,1,ObjectReader.java,readValues,ambiguous-same-name,"12 methods named readValues in ObjectReader.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run2,JacksonDatabind-71,1,StdKeyDeserializer.java,forType,ambiguous-same-name,"2 methods named forType in StdKeyDeserializer.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run2,JacksonDatabind-81,4,POJOPropertyBuilder.java,refineSerializationType,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run2,JacksonDatabind-100,1,TextNode.java,getBinaryValue,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run2,Jsoup-49,4,Node.java,addChildren,ambiguous-same-name,"2 methods named addChildren in Node.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run2,Jsoup-49,5,Node.java,addChildren,ambiguous-same-name,"2 methods named addChildren in Node.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run2,Jsoup-65,2,HtmlTreeBuilderState.java,InHead.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep MA-coop,ext_gptoss_ma_run2,Jsoup-65,3,HtmlTreeBuilderState.java,InBody.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep MA-coop,ext_gptoss_ma_run2,JxPath-3,3,JXPathContextReferenceImpl.java,createPath,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run2,JxPath-9,1,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run2,JxPath-22,1,DOMNodePointer.java,getNamespaceURI,ambiguous-same-name,"3 methods named getNamespaceURI in DOMNodePointer.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run2,Lang-52,1,StringEscapeUtils.java,"escapeJavaStyleString(Writer out, String str, boolean escapeSingleQuote)",resolved-correct,parameter types identify 1 changed method(s)
+rep MA-coop,ext_gptoss_ma_run2,Lang-52,2,StringEscapeUtils.java,"escapeJavaStyleString(String str, boolean escapeSingleQuotes)",resolved-wrong,parameter types identify method(s) that were not changed
+rep MA-coop,ext_gptoss_ma_run2,Math-83,4,SimplexTableau.java,getBasicRow,ambiguous-same-name,"2 methods named getBasicRow in SimplexTableau.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run2,Math-106,2,FractionFormat.java,parse,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run3,Closure-61,1,NodeUtil.java,functionCallHasSideEffects,ambiguous-same-name,"2 methods named functionCallHasSideEffects in NodeUtil.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run3,Closure-86,1,NodeUtil.java,evaluatesToLocalValue,ambiguous-same-name,"2 methods named evaluatesToLocalValue in NodeUtil.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run3,Closure-95,3,TypedScopeCreator.java,defineSlot,ambiguous-same-name,"2 methods named defineSlot in TypedScopeCreator.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run3,Closure-137,1,MakeDeclaredNamesUnique.java,ContextualRenameInverter.visit,resolved-correct,class ContextualRenameInverter identify 1 changed method(s)
+rep MA-coop,ext_gptoss_ma_run3,JacksonDatabind-4,1,ObjectArrayDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run3,JacksonDatabind-4,3,CollectionDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run3,JacksonDatabind-7,3,TokenBufferDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run3,JacksonDatabind-7,4,StdDelegatingDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run3,JacksonDatabind-8,3,CreatorCollector.java,verifyNonDup,ambiguous-same-name,"2 methods named verifyNonDup in CreatorCollector.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run3,JacksonDatabind-28,1,JsonNodeDeserializer.java,ObjectDeserializer.deserialize,resolved-correct,class ObjectDeserializer identify 1 changed method(s)
+rep MA-coop,ext_gptoss_ma_run3,JacksonDatabind-28,5,JsonNodeDeserializer.java,deserialize,ambiguous-same-name,"3 methods named deserialize in JsonNodeDeserializer.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run3,JacksonDatabind-57,3,ObjectReader.java,readValues,ambiguous-same-name,"12 methods named readValues in ObjectReader.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run3,JacksonDatabind-71,1,StdKeyDeserializer.java,forType,ambiguous-same-name,"2 methods named forType in StdKeyDeserializer.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run3,JacksonDatabind-71,3,StdKeyDeserializer.java,StringKD.forType,resolved-wrong,class StringKD identify method(s) that were not changed
+rep MA-coop,ext_gptoss_ma_run3,JacksonDatabind-100,1,TextNode.java,getBinaryValue,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run3,JacksonDatabind-112,5,CollectionDeserializer.java,createContextual,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run3,JacksonXml-5,1,XmlSerializerProvider.java,"XmlSerializerProvider(XmlSerializerProvider src, SerializationConfig config, SerializerFactory f)",resolved-wrong,parameter types identify method(s) that were not changed
+rep MA-coop,ext_gptoss_ma_run3,JacksonXml-5,2,XmlSerializerProvider.java,XmlSerializerProvider(XmlSerializerProvider src),resolved-correct,parameter types identify 1 changed method(s)
+rep MA-coop,ext_gptoss_ma_run3,Jsoup-49,1,Node.java,addChildren,ambiguous-same-name,"2 methods named addChildren in Node.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run3,Jsoup-65,3,HtmlTreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep MA-coop,ext_gptoss_ma_run3,JxPath-3,3,JXPathContextReferenceImpl.java,createPath,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run3,JxPath-9,1,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run3,JxPath-9,5,CoreOperationCompare.java,equal (context version),ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run3,JxPath-22,1,DOMNodePointer.java,getNamespaceURI,ambiguous-same-name,"3 methods named getNamespaceURI in DOMNodePointer.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run3,Lang-52,1,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep MA-coop,ext_gptoss_ma_run3,Math-74,1,AdamsMoultonIntegrator.java,integrate,near-miss (other file),method name is faulty in another file
+rep MA-coop,ext_gptoss_ma_run3,Math-106,2,FractionFormat.java,parse,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run1,Closure-61,1,NodeUtil.java,functionCallHasSideEffects,ambiguous-same-name,"2 methods named functionCallHasSideEffects in NodeUtil.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run1,Closure-86,1,NodeUtil.java,evaluatesToLocalValue,ambiguous-same-name,"2 methods named evaluatesToLocalValue in NodeUtil.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run1,Closure-95,5,TypedScopeCreator.java,defineSlot,ambiguous-same-name,"2 methods named defineSlot in TypedScopeCreator.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run1,Closure-137,3,MakeDeclaredNamesUnique.java,visit,ambiguous-same-name,"2 methods named visit in MakeDeclaredNamesUnique.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run1,JacksonDatabind-4,1,ObjectArrayDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run1,JacksonDatabind-4,4,CollectionDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run1,JacksonDatabind-7,3,TokenBufferDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run1,JacksonDatabind-7,4,StdDelegatingDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run1,JacksonDatabind-8,1,CreatorCollector.java,verifyNonDup,ambiguous-same-name,"2 methods named verifyNonDup in CreatorCollector.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run1,JacksonDatabind-12,3,BeanDeserializerBase.java,isCachable,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run1,JacksonDatabind-28,1,BeanDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run1,JacksonDatabind-28,3,JsonNodeDeserializer.java,deserialize,ambiguous-same-name,"3 methods named deserialize in JsonNodeDeserializer.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run1,JacksonDatabind-57,5,ObjectReader.java,readValues(Reader src),resolved-wrong,parameter types identify method(s) that were not changed
+rep MA-debate,ext_gptoss_ma_run1,JacksonDatabind-71,2,StdKeyDeserializer.java,forType,ambiguous-same-name,"2 methods named forType in StdKeyDeserializer.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run1,JacksonDatabind-100,4,TextNode.java,getBinaryValue,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run1,JacksonXml-5,1,XmlSerializerProvider.java,XmlSerializerProvider(XmlSerializerProvider src),resolved-correct,parameter types identify 1 changed method(s)
+rep MA-debate,ext_gptoss_ma_run1,Jsoup-49,1,Node.java,addChildren,ambiguous-same-name,"2 methods named addChildren in Node.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run1,Jsoup-65,1,HtmlTreeBuilderState.java,InTable.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep MA-debate,ext_gptoss_ma_run1,JxPath-3,1,JXPathContextReferenceImpl.java,createPath,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run1,JxPath-9,1,CoreOperationCompare.java,"equal(Object, Object)",resolved-correct,parameter types identify 1 changed method(s)
+rep MA-debate,ext_gptoss_ma_run1,JxPath-9,2,CoreOperationCompare.java,"equal(EvalContext, Expression, Expression)",resolved-wrong,parameter types identify method(s) that were not changed
+rep MA-debate,ext_gptoss_ma_run1,JxPath-22,2,DOMNodePointer.java,getNamespaceURI,ambiguous-same-name,"3 methods named getNamespaceURI in DOMNodePointer.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run1,Lang-52,1,StringEscapeUtils.java,"escapeJavaStyleString(Writer, String, boolean)",resolved-correct,parameter types identify 1 changed method(s)
+rep MA-debate,ext_gptoss_ma_run1,Lang-52,2,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run1,Math-74,4,AdamsMoultonIntegrator.java,integrate,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run1,Math-106,2,FractionFormat.java,parse,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run2,Closure-61,1,NodeUtil.java,functionCallHasSideEffects,ambiguous-same-name,"2 methods named functionCallHasSideEffects in NodeUtil.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run2,Closure-86,2,NodeUtil.java,evaluatesToLocalValue,ambiguous-same-name,"2 methods named evaluatesToLocalValue in NodeUtil.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run2,Closure-95,4,TypedScopeCreator.java,defineSlot,ambiguous-same-name,"2 methods named defineSlot in TypedScopeCreator.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run2,Closure-137,2,MakeDeclaredNamesUnique.java,visit (separator‑handling overload),ambiguous-same-name,"2 methods named visit in MakeDeclaredNamesUnique.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run2,JacksonDatabind-4,3,ObjectArrayDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run2,JacksonDatabind-4,4,CollectionDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run2,JacksonDatabind-7,3,TokenBufferDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run2,JacksonDatabind-7,5,StdDelegatingDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run2,JacksonDatabind-8,2,CreatorCollector.java,verifyNonDup,ambiguous-same-name,"2 methods named verifyNonDup in CreatorCollector.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run2,JacksonDatabind-28,1,JsonNodeDeserializer.java,ObjectDeserializer.deserialize,resolved-correct,class ObjectDeserializer identify 1 changed method(s)
+rep MA-debate,ext_gptoss_ma_run2,JacksonDatabind-28,2,BeanDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run2,JacksonDatabind-57,1,ObjectReader.java,readValues,ambiguous-same-name,"12 methods named readValues in ObjectReader.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run2,JacksonDatabind-71,2,StdKeyDeserializer.java,forType,ambiguous-same-name,"2 methods named forType in StdKeyDeserializer.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run2,JacksonDatabind-100,2,TextNode.java,getBinaryValue,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run2,JacksonDatabind-107,2,AsArrayTypeDeserializer.java,_findDeserializer,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run2,JacksonXml-5,1,XmlSerializerProvider.java,XmlSerializerProvider(XmlSerializerProvider src),resolved-correct,parameter types identify 1 changed method(s)
+rep MA-debate,ext_gptoss_ma_run2,Jsoup-49,1,Node.java,"addChildren(int, Node...)",resolved-correct,parameter types identify 1 changed method(s)
+rep MA-debate,ext_gptoss_ma_run2,Jsoup-65,1,HtmlTreeBuilderState.java,InTable.process,ambiguous-same-name,"23 methods named process in HtmlTreeBuilderState.java, 2 changed"
+rep MA-debate,ext_gptoss_ma_run2,JxPath-3,2,JXPathContextReferenceImpl.java,createPath,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run2,JxPath-9,1,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run2,JxPath-22,3,DOMNodePointer.java,getNamespaceURI,ambiguous-same-name,"3 methods named getNamespaceURI in DOMNodePointer.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run2,Lang-52,1,StringEscapeUtils.java,"escapeJavaStyleString(Writer out, String str, boolean escapeSingleQuote)",resolved-correct,parameter types identify 1 changed method(s)
+rep MA-debate,ext_gptoss_ma_run2,Lang-52,2,StringEscapeUtils.java,"escapeJavaStyleString(String str, boolean escapeSingleQuotes)",resolved-wrong,parameter types identify method(s) that were not changed
+rep MA-debate,ext_gptoss_ma_run2,Math-74,2,AdamsMoultonIntegrator.java,integrate,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run2,Math-79,1,MathUtils.java,distance,ambiguous-same-name,"2 methods named distance in MathUtils.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run2,Math-83,4,SimplexTableau.java,getBasicRow,ambiguous-same-name,"2 methods named getBasicRow in SimplexTableau.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run2,Math-106,2,FractionFormat.java,parse,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run3,Closure-41,2,FunctionTypeBuilder.java,inferParameterTypes,ambiguous-same-name,"2 methods named inferParameterTypes in FunctionTypeBuilder.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run3,Closure-61,1,NodeUtil.java,functionCallHasSideEffects,ambiguous-same-name,"2 methods named functionCallHasSideEffects in NodeUtil.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run3,Closure-86,1,NodeUtil.java,evaluatesToLocalValue,ambiguous-same-name,"2 methods named evaluatesToLocalValue in NodeUtil.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run3,Closure-95,4,TypedScopeCreator.java,defineSlot,ambiguous-same-name,"2 methods named defineSlot in TypedScopeCreator.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run3,Closure-137,1,MakeDeclaredNamesUnique.java,ContextualRenameInverter.visit,resolved-correct,class ContextualRenameInverter identify 1 changed method(s)
+rep MA-debate,ext_gptoss_ma_run3,JacksonDatabind-4,1,ObjectArrayDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run3,JacksonDatabind-4,5,CollectionDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run3,JacksonDatabind-7,4,TokenBufferDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run3,JacksonDatabind-7,5,StdDelegatingDeserializer.java,deserialize,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run3,JacksonDatabind-8,2,CreatorCollector.java,verifyNonDup,ambiguous-same-name,"2 methods named verifyNonDup in CreatorCollector.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run3,JacksonDatabind-28,1,JsonNodeDeserializer.java,ObjectDeserializer.deserialize,resolved-correct,class ObjectDeserializer identify 1 changed method(s)
+rep MA-debate,ext_gptoss_ma_run3,JacksonDatabind-57,1,ObjectReader.java,readValues,ambiguous-same-name,"12 methods named readValues in ObjectReader.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run3,JacksonDatabind-100,2,TextNode.java,getBinaryValue,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run3,JacksonDatabind-112,5,CollectionDeserializer.java,createContextual,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run3,JacksonXml-5,1,XmlSerializerProvider.java,XmlSerializerProvider,ambiguous-same-name,"3 methods named XmlSerializerProvider in XmlSerializerProvider.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run3,Jsoup-49,1,Node.java,addChildren,ambiguous-same-name,"2 methods named addChildren in Node.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run3,JxPath-9,1,CoreOperationCompare.java,equal,ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run3,JxPath-9,5,CoreOperationCompare.java,equal (context version),ambiguous-same-name,"2 methods named equal in CoreOperationCompare.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run3,JxPath-22,1,DOMNodePointer.java,getNamespaceURI(Node),resolved-correct,parameter types identify 1 changed method(s)
+rep MA-debate,ext_gptoss_ma_run3,JxPath-22,3,DOMNodePointer.java,getNamespaceURI,ambiguous-same-name,"3 methods named getNamespaceURI in DOMNodePointer.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run3,Lang-52,1,StringEscapeUtils.java,escapeJavaStyleString (Writer overload),ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run3,Lang-52,2,StringEscapeUtils.java,escapeJavaStyleString,ambiguous-same-name,"2 methods named escapeJavaStyleString in StringEscapeUtils.java, 1 changed"
+rep MA-debate,ext_gptoss_ma_run3,Math-71,1,AbstractIntegrator.java,integrate,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run3,Math-74,3,AdamsMoultonIntegrator.java,integrate,near-miss (other file),method name is faulty in another file
+rep MA-debate,ext_gptoss_ma_run3,Math-106,3,FractionFormat.java,parse,near-miss (other file),method name is faulty in another file
+SA-budget,budget,Cli-14,1,FileValidator.java,validate,near-miss (other file),method name is faulty in another file
+SA-budget,budget,Cli-14,2,ArgumentImpl.java,validate,near-miss (other file),method name is faulty in another file
+SA-budget,budget,Closure-7,1,ChainableReverseAbstractInterpreter.java,caseObjectType,ambiguous-same-name,"3 methods named caseObjectType in ChainableReverseAbstractInterpreter.java, 1 changed"
+SA-budget,budget,Closure-39,2,ProxyObjectType.java,toStringHelper,near-miss (other file),method name is faulty in another file
+SA-budget,budget,Compress-3,1,ArchiveOutputStream.java,finish,near-miss (other file),method name is faulty in another file
+SA-budget,budget,Compress-3,3,ArchiveOutputStream.java,putArchiveEntry,near-miss (other file),method name is faulty in another file
+SA-budget,budget,Compress-3,4,ArchiveOutputStream.java,closeArchiveEntry,near-miss (other file),method name is faulty in another file
+SA-budget,budget,Compress-25,2,ZipArchiveInputStream.java,ZipArchiveInputStream,ambiguous-same-name,"4 methods named ZipArchiveInputStream in ZipArchiveInputStream.java, 1 changed"
+SA-budget,budget,JacksonCore-1,3,NumberInput.java,parseBigDecimal,ambiguous-same-name,"3 methods named parseBigDecimal in NumberInput.java, 2 changed"
+SA-budget,budget,Jsoup-15,1,TreeBuilderState.java,process,ambiguous-same-name,"23 methods named process in TreeBuilderState.java, 1 changed"
+SA-budget,budget,Lang-8,1,FastDatePrinter.java,appendTo,ambiguous-same-name,"21 methods named appendTo in FastDatePrinter.java, 1 changed"
+SA-budget,budget,Time-3,1,ZonedChronology.java,add,near-miss (other file),method name is faulty in another file
+SA-budget,budget,Time-27,2,PeriodFormatterBuilder.java,toFormatter,ambiguous-same-name,"2 methods named toFormatter in PeriodFormatterBuilder.java, 1 changed"
