@@ -1,8 +1,8 @@
-# Round-2 labels that contradict the Verifier's reason (Cell 51)
-Label = the automatic "meaning" that Cell 45 added to each round-1 reply of the Verifier. Counted: replies to an objection with decision "reject" whose reason agrees with the Critic (keyword search; a minimum count).
+# Round-2 labels that may contradict the Verifier's reason (Cell 51)
+Label = the automatic "meaning" that Cell 45 added to each round-1 reply of the Verifier. Counted: replies to an objection with decision "reject" whose reason seems to agree with the Critic (keyword search; a heuristic, not an exhaustive semantic validation).
 
 - labels with a meaning: 2319 {'critic_replay_gpt_oss_120b': 80, 'ext_gptoss_ma_run1': 547, 'ext_gptoss_ma_run2': 510, 'ext_gptoss_ma_run3': 532, 'gptoss_ma_run1': 289, 'ma_run2': 62, 'ma_run3': 74, 'ma_run': 68, 'mixed_ma_run1': 157}
-- contradicting labels found: 18 in 17 bug-runs
+- potentially inconsistent labels flagged: 18 in 17 bug-runs
   - critic_replay_gpt_oss_120b: 1 bug-run(s)
   - ext_gptoss_ma_run1: 5 bug-run(s)
   - ext_gptoss_ma_run2: 2 bug-run(s)

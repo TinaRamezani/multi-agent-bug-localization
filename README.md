@@ -139,9 +139,10 @@ Made on 10 December 2026, before the thesis was submitted. No new algorithm and 
 7. **Labels of the corrected round 2 (known limitation, 12 December 2026).** Cell 45 adds an automatic meaning to
    each round-1 reply of the Verifier, derived from its decision word. In a few replies the model wrote "reject" for
    the method while its reason agreed with the Critic, so the label contradicts the reason. A keyword search
-   (Cell 51) found at least 18 such labels in 17 bug-runs, of 2,319 labels (3 of the 77 Gemini bug-runs with a
-   second round). The Critic always also received the Verifier's own decision and reason. These bug-runs were not
-   re-run; thesis Section 5.6 reports this.
+   (Cell 51) flagged 18 potentially inconsistent labels in 17 bug-runs, among 2,319 labels (3 of the 77 Gemini
+   bug-runs with a second round); this heuristic is not an exhaustive semantic validation. The Critic always also
+   received the Verifier's own decision and reason. These bug-runs were not re-run, and the effect of the ambiguous
+   labels on the final rankings was not measured; thesis Section 5.6 reports this.
 
 ## Contributions
 
@@ -302,7 +303,7 @@ docs/    power_analysis.md (source of the power numbers in thesis Sections 5.6 a
 | `cell47_advisor_final_checks.py` / `cell48_advisor_last_numbers.py` | every remaining number with the corrected debate |
 | `cell49_nonexisting_methods.py` | non-existing methods in the final team rankings (Section 4.6); Gson scores under both matching rules |
 | `cell50_dollar_files.py` | `$` file names in all Section 4.6 counts (single agent, hypotheses, rankings) |
-| `cell51_round2_label_check.py` | round-2 labels that contradict the Verifier's own reason (keyword search) |
+| `cell51_round2_label_check.py` | round-2 labels that may contradict the Verifier's own reason (keyword-search heuristic) |
 
 Run names: Gemini team run 1 is stored as `ma_run` (without the 1), runs 2 and 3 as `ma_run2`, `ma_run3`; Gemini SA
 runs `hard_run1..3`, SA-sameFiles `same_ma_run1..3`; gpt-oss on the 51 bugs `gptoss_sa_run1`, `gptoss_ma_run1`; mixed
@@ -323,8 +324,11 @@ All analyses can be repeated **without any model calls** from `data/raw_outputs.
 with the CSV files in `data/`, then run Cell 1 and the analysis cells (15, 18, 34, 35, 41-44, 46-51).
 **Exception:** the checks that read the buggy source code (method identity and existence in Cells 44, 46, 49 and
 50; Ochiai in Cell 21) need the per-bug source snapshots (`snapshots/<Project>_<id>.json.gz`), which are not in the
-three zips because of their size. Rebuild them with the Defects4J preparation cells (Cells 2, 3 and 11 for the main study,
-Cell 31 for the extension) before running these cells; all other numbers are recomputed from the zips alone.
+three zips because of their size. Generate them in a separate, clean preparation directory **before** importing the
+archived inputs (Cells 2, 3 and 11 for the main study, Cell 31 for the extension; Cell 31 skips bugs whose input file
+already exists, so it would not rebuild their snapshots in a directory that already holds the archived inputs). Then
+copy only the generated `snapshots/` into the analysis directory with the archived results, keeping the archived
+inputs, predictions and answer keys unchanged. All other numbers are recomputed from the zips alone.
 
 ## Citation
 
