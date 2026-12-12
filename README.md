@@ -12,7 +12,7 @@ OpenAI's open-weight `gpt-oss-120b`, including a replication on 100 new bugs who
 
 > **Version note (11 December 2026).** After the advisor's review, one implementation error was corrected
 > (debate round 2, see [Corrections after the advisor's review](#corrections-after-the-advisors-review)) and several
-> extra checks were added (Cells 40-51). All numbers below are the corrected ones and match the final thesis.
+> extra checks were added (Cells 40-52). All numbers below are the corrected ones and match the final thesis.
 > The original result files are kept unchanged next to the corrected ones.
 
 ## Main findings
@@ -86,7 +86,7 @@ Full statistics: [`results/analysis_report.md`](results/analysis_report.md) (Gem
 [`results/replication_cell35.md`](results/replication_cell35.md) (100 new bugs),
 [`results/validation_cell37.md`](results/validation_cell37.md) (answer-key check, stage-by-stage recall, re-runs),
 [`results/advisor_checks/`](results/advisor_checks/) (corrected debate, matching check, file recall, cost per stage;
-Cells 40-51). Reports written before the correction (for example `cross_model_cell34.md`, `replication_cell35.md`)
+Cells 40-52). Reports written before the correction (for example `cross_model_cell34.md`, `replication_cell35.md`)
 contain the ORIGINAL debate numbers; they are kept for reference.
 Table numbers inside the reports in `results/advisor_checks/` follow the thesis draft at the time each report
 was written. A table was later added to Chapter 4, so some later tables are numbered one higher in the final thesis
@@ -145,8 +145,13 @@ Made on 10 December 2026, before the thesis was submitted. No new algorithm and 
    the method while its reason agreed with the Critic, so the label contradicts the reason. A keyword search
    (Cell 51) flagged 18 potentially inconsistent labels in 17 bug-runs, among 2,319 labels (3 of the 77 Gemini
    bug-runs with a second round); this heuristic is not an exhaustive semantic validation. The Critic always also
-   received the Verifier's own decision and reason. These bug-runs were not re-run, and the effect of the ambiguous
-   labels on the final rankings was not measured; thesis Section 5.6 reports this.
+   received the Verifier's own decision and reason. These bug-runs were not re-run. A free sensitivity check
+   (Cell 52, 13 December 2026) replaces the debate ranking of the 17 flagged bug-runs by the cooperative ranking
+   (as if the debate had no effect there): in 12 of the 17 bug-runs the rank of the first faulty method was the same
+   before and after the debate; Top-1 of MA-debate moves by at most one bug per configuration (Gemini 55.6% -> 54.9%,
+   mixed team 47.1% -> 49.0%, others unchanged), Top-5 by at most 0.4 points, and no paired test of the Gemini team
+   becomes significant (MA-debate vs SA 5 against 3, p = 0.727; vs MA-coop 0 against 2, p = 0.500). This does not
+   show what a re-run with corrected labels would return. Thesis Section 5.6 reports this.
 
 ## Contributions
 
@@ -261,7 +266,7 @@ data/    ground_truth_all.csv (answer key of the 268 main-study bugs), ground_tr
          the 100-bug sample, all runs with gpt-oss / mixed team / critic replay, inputs of the 100 bugs),
          raw_outputs_fixr2.zip (the corrected debate round 2: MA_states_<run>_fixr2/ and
          MA_usage_<run>_fixr2.jsonl for the 9 team runs; the original files are unchanged)
-results/ analysis reports and figures; results/advisor_checks/ = reports of Cells 40-51;
+results/ analysis reports and figures; results/advisor_checks/ = reports of Cells 40-52;
          results/SBFL_ochiai_v2.csv = Ochiai ranking of the 27 bugs with coverage data (Cell 21)
 docs/    power_analysis.md (source of the power numbers in thesis Sections 5.6 and 6)
 ```
@@ -308,6 +313,7 @@ docs/    power_analysis.md (source of the power numbers in thesis Sections 5.6 a
 | `cell49_nonexisting_methods.py` | non-existing methods in the final team rankings (Section 4.6); Gson scores under both matching rules |
 | `cell50_dollar_files.py` | `$` file names in all Section 4.6 counts (single agent, hypotheses, rankings) |
 | `cell51_round2_label_check.py` | round-2 labels that may contradict the Verifier's own reason (keyword-search heuristic) |
+| `cell52_flagged_labels_sensitivity.py` | sensitivity of the results to the 18 flagged round-2 labels (no model calls) |
 
 Run names: Gemini team run 1 is stored as `ma_run` (without the 1), runs 2 and 3 as `ma_run2`, `ma_run3`; Gemini SA
 runs `hard_run1..3`, SA-sameFiles `same_ma_run1..3`; gpt-oss on the 51 bugs `gptoss_sa_run1`, `gptoss_ma_run1`; mixed
