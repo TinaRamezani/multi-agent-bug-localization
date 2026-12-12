@@ -8,11 +8,11 @@ The thesis asks whether a **team of LLM agents with different roles** (Trace Int
 Hypothesis Formulator, Verifier and an Adversarial Critic that debates with the Verifier) localizes the faulty
 **method** of a Java bug better than a **single LLM agent**, on real bugs from [Defects4J](https://github.com/rjust/defects4j).
 The main study uses `gemini-3.5-flash`; all key comparisons were repeated with a second model family,
-OpenAI's open-weight `gpt-oss-120b`, including a pre-registered replication on 100 new bugs.
+OpenAI's open-weight `gpt-oss-120b`, including a replication on 100 new bugs whose sample was fixed before any run.
 
 > **Version note (11 December 2026).** After the advisor's review, one implementation error was corrected
 > (debate round 2, see [Corrections after the advisor's review](#corrections-after-the-advisors-review)) and several
-> extra checks were added (Cells 40-48). All numbers below are the corrected ones and match the final thesis.
+> extra checks were added (Cells 40-50). All numbers below are the corrected ones and match the final thesis.
 > The original result files are kept unchanged next to the corrected ones.
 
 ## Main findings
@@ -21,7 +21,8 @@ OpenAI's open-weight `gpt-oss-120b`, including a pre-registered replication on 1
    trace), Gemini localized **81% (Top-5)** of 268 public Defects4J bugs (stable over three runs: 81.0%, 82.1%, 81.3%);
    gpt-oss-120b localized 62% of the same bugs and 49% of all 812 usable Defects4J bugs. When the test or stack trace
    names the faulty method, both models find it (94% vs 90%); the difference between the models lies in the bugs
-   without such a clue (62% vs 23%), which is consistent with memorization of the public benchmark
+   without such a clue (62% vs 23%), which is consistent with prior exposure to the public benchmark (possible data
+   contamination); it does not prove memorization
    ([`results/clue_analysis.md`](results/clue_analysis.md)). All main experiments therefore use **no-code-filtered
    "hard" bugs** that the model could *not* localize without code.
 2. **Team vs. single agent - the same small, non-significant tendency in both studies.** Top-1 values are means over
@@ -35,7 +36,8 @@ OpenAI's open-weight `gpt-oss-120b`, including a pre-registered replication on 1
      p-values below 0.05 in the additional comparisons (for example the replication MRR of the team before the debate
      against the single agent, Wilcoxon p = 0.033) are uncorrected and exploratory. With 51 or 100 bugs the exact
      McNemar test (alpha 0.05, power 80%) can only detect differences of roughly 8-16 points; a 4-point difference
-     would need about 400-800 bugs. A non-significant result is not evidence that the configurations are equal.
+     would need about 400-800 bugs ([`docs/power_analysis.md`](docs/power_analysis.md)). A non-significant result is not
+   evidence that the configurations are equal.
 3. **The small gain appears to be associated with file selection.** A single agent given *the same files the team
    chose* (SA-sameFiles) reaches most of the team's accuracy: Gemini 56.2% vs team 56.9% Top-1; gpt-oss on the 100 new
    bugs 41.7% vs team 43.0% (single agent alone 39.0%), and the same Top-5 as the team (64.0%). Caveat: not a full
@@ -84,12 +86,27 @@ Full statistics: [`results/analysis_report.md`](results/analysis_report.md) (Gem
 [`results/replication_cell35.md`](results/replication_cell35.md) (100 new bugs),
 [`results/validation_cell37.md`](results/validation_cell37.md) (answer-key check, stage-by-stage recall, re-runs),
 [`results/advisor_checks/`](results/advisor_checks/) (corrected debate, matching check, file recall, cost per stage;
-Cells 40-48). Reports written before the correction (for example `cross_model_cell34.md`, `replication_cell35.md`)
+Cells 40-50). Reports written before the correction (for example `cross_model_cell34.md`, `replication_cell35.md`)
 contain the ORIGINAL debate numbers; they are kept for reference.
 
 ![Single agent and team before and after the debate](results/figures/fig_4_8_before_after_debate_fixed.png)
 ![Where bugs are lost, three teams](results/figures/fig_4_7_stages_three_teams_fixed.png)
 ![Accuracy versus cost](results/figures/fig_4_1_accuracy_cost_v3.png)
+
+## Which code gives the final numbers
+
+The thesis reports the results **after** the correction of debate round 2. Some cells are kept unchanged on purpose,
+so that the original runs stay reproducible:
+
+- `cell14_multi_agent.py` is the **historical** team code that produced the runs. Its debate round 2 gives the Critic
+  the verdicts from before the debate; for new runs, use the round-2 logic of `cell45_fix_debate_round2.py`.
+- `cell45_fix_debate_round2.py` is **the correction**. It re-runs only round 2 from the stored states and writes
+  `MA_states_<run>_fixr2/`. `DRY_RUN = True` by default (no model calls); set it to `False` only to pay for API calls.
+- `cell15_analysis_statistics.py` is the **original** analysis: it reads `MA_states_<run>/` (before the correction),
+  counts any answer-key file for file recall and one team cost for all stages.
+- The **final** numbers come from Cells 44 (`advisor_checks_cell44_after_fix.md`), 46, 47, 48, 49 and 50 (reports in
+  `results/advisor_checks/`); the mean-over-runs confidence intervals from Cell 41; the power numbers from
+  `docs/power_analysis.md`.
 
 ## Corrections after the advisor's review
 
@@ -105,13 +122,20 @@ Made on 10 December 2026, before the thesis was submitted. No new algorithm and 
    re-run is a new random sample (temperature 1.0), small before/after differences mix the fix with run-to-run noise.
 2. **Answer-key matching check.** Methods are matched by file and method name, so overloads are not distinguished.
    Every hit in the first five answers was checked against the buggy source: with explicit evidence (parameter
-   types, class or path written by the model) the scores did not change on the 51 bugs and changed by at most 0.6
-   points on the 100 new bugs. A conservative estimate (every ambiguous hit counted as a miss) changed no test result.
+   types, class or path written by the model) the scores did not change on the 51 bugs and changed by less than one
+   point on the 100 new bugs. A conservative estimate (every ambiguous hit counted as a miss) changed no test result.
 3. **File recall** now counts only files that contain a faulty method (replication: single agent 66.7, team 71.7
    bugs per run); all dependent numbers were recomputed.
 4. **Cost per stage** (MA-hyp, MA-coop, MA-debate) instead of one team cost for all stages.
 5. **Every table of the thesis was regenerated from the raw outputs** (Cells 44, 46-48). The only differences were
    one copied confidence interval (corrected) and the documented 0.001 MRR rounding difference.
+6. **File names that begin with `$` (12 December 2026).** Some helper functions cut file names at the `$` sign, so
+   `$Gson$Types.java` (Gson) became an empty name. (a) The count of non-existing methods (thesis Section 4.6) had
+   counted the real methods of this file as non-existing; corrected: single agent 1/84, 2/89, 3/97, team hypotheses
+   1/107, 3/100, 2/90, final team rankings after the corrected debate 0/111, 0/111, 0/114 (Cells 49 and 50).
+   (b) The team's method-body tool could not supply methods of this file (Gson-18, all three Gemini team runs).
+   (c) Scores are not affected: 81 Gson bug-runs give the same result under both matching rules (Cell 49).
+   The answer key itself names the file correctly.
 
 ## Contributions
 
@@ -123,7 +147,7 @@ Made on 10 December 2026, before the thesis was submitted. No new algorithm and 
 3. **Controls that separate the ingredients of the team**: SA-sameFiles, the ranking before verification (MA-hyp) and
    before the debate (MA-coop), a cost-matched ensemble (SA-budget), a Critic from another model family and a mixed
    team.
-4. **Replication** with a second model family and on a pre-registered sample of 100 new bugs, with a power/sensitivity
+4. **Replication** with a second model family and on a sample of 100 new bugs fixed before any run, with a power/sensitivity
    analysis, bug-level paired statistics, project-level robustness checks and token costs.
 
 ## How it works
@@ -133,7 +157,7 @@ The study:
 ```mermaid
 flowchart LR
     A["268 Defects4J bugs<br/>11 Java projects"] --> B["No-code control<br/>test + trace only"]
-    B -->|"found in top 5: 217"| X["excluded<br/>(memorized or given away by the test)"]
+    B -->|"found in top 5: 217"| X["excluded<br/>(localized without code: possible<br/>contamination or test clues)"]
     B -->|"not found: 51"| H["51 hard bugs"]
     H --> SA["Single agent<br/>3 runs"]
     H --> MA["Multi-agent team<br/>3 runs"]
@@ -181,7 +205,8 @@ The orchestrator never uses the answer key. The Critic sees the code of the rank
   usable bugs of 17 projects -> 412 hard for gpt-oss -> random sample of 100.
 - Evaluation at method level: a prediction is correct if the file name and method name match a method changed by
   the developer's fix (answer key built from the Defects4J patches with a Java parser; it agrees with the official
-  Defects4J lists of modified classes for all 812 bugs). Metrics: Top-1/3/5, MRR, file recall, tokens, latency.
+  Defects4J lists of modified classes for all 812 bugs; the check first reported 809 of 812 because it cut the class
+  name `$Gson$Types` at the `$` sign). Metrics: Top-1/3/5, MRR, file recall, tokens, latency.
   Statistics use the bug as the unit (exact McNemar on majority outcomes, Wilcoxon, bootstrap 95% CI, project-level
   checks). API or format errors are never counted as misses: the bug is run again.
 - Experiments ran between 2026-11-10 and 2026-12-04 in Google Colab; the corrected debate round 2 was re-run on
@@ -194,8 +219,8 @@ The orchestrator never uses the answer key. The Critic sees the code of the rank
 
 ## Limitations
 
-- **Sample size**: 51 and 100 hard bugs can only detect differences of roughly 8-16 points; "not significant" does not
-  mean "equal".
+- **Sample size**: 51 and 100 hard bugs can only detect differences of roughly 8-16 points
+  ([`docs/power_analysis.md`](docs/power_analysis.md)); "not significant" does not mean "equal".
 - **Two model families**, **one language and benchmark** (Java, Defects4J); the mixed team and the critic replay were
   run once each; prompts were not tuned per model.
 - **The hard set** was chosen with one no-code run at temperature 1.0. Two repeated runs found 14 of the 51 bugs at
@@ -225,7 +250,9 @@ data/    ground_truth_all.csv (answer key of the 268 main-study bugs), ground_tr
          the 100-bug sample, all runs with gpt-oss / mixed team / critic replay, inputs of the 100 bugs),
          raw_outputs_fixr2.zip (the corrected debate round 2: MA_states_<run>_fixr2/ and
          MA_usage_<run>_fixr2.jsonl for the 9 team runs; the original files are unchanged)
-results/ analysis reports and figures; results/advisor_checks/ = reports of Cells 40-48
+results/ analysis reports and figures; results/advisor_checks/ = reports of Cells 40-50;
+         results/SBFL_ochiai_v2.csv = Ochiai ranking of the 27 bugs with coverage data (Cell 21)
+docs/    power_analysis.md (source of the power numbers in thesis Sections 5.6 and 6)
 ```
 
 | File | What it does |
@@ -251,7 +278,7 @@ results/ analysis reports and figures; results/advisor_checks/ = reports of Cell
 | `cell30_mixed_team.py` | mixed team: one model per role |
 | `cell31_extend_pool.py` | build all 812 usable Defects4J bugs (same rules as Cell 11) |
 | `cell32_control_ext_gptoss.py` | no-code control with gpt-oss on all 812 bugs -> 412 hard bugs |
-| `cell33_sample_gptoss.py` | pre-registered random sample of 100 new hard bugs; SA x3 and team x3 (Cell 13/14 code embedded unchanged) |
+| `cell33_sample_gptoss.py` | random sample (fixed seed, saved before any run) of 100 new hard bugs; SA x3 and team x3 (Cell 13/14 code embedded unchanged) |
 | `cell34_cross_model_analysis.py` | cross-model analysis (main table, paired tests, funnel, critic, cost, clue split) |
 | `cell35_replication_analysis.py` | the same analysis for the 100-bug replication, with project clustering |
 | `cell36_samefiles_ext_gptoss.py` | SA-sameFiles with gpt-oss on the 100 new bugs (Cell 16 code embedded unchanged) |
@@ -267,6 +294,8 @@ results/ analysis reports and figures; results/advisor_checks/ = reports of Cell
 | `cell45_fix_debate_round2.py` | correction of debate round 2 and re-run of only round 2 from the stored states (paid, budget-capped) |
 | `cell46_advisor_followup.py` | matching scores (official / corrected / conservative), corrected file recall and dependent analyses |
 | `cell47_advisor_final_checks.py` / `cell48_advisor_last_numbers.py` | every remaining number with the corrected debate |
+| `cell49_nonexisting_methods.py` | non-existing methods in the final team rankings (Section 4.6); Gson scores under both matching rules |
+| `cell50_dollar_files.py` | `$` file names in all Section 4.6 counts (single agent, hypotheses, rankings) |
 
 Run names: Gemini team run 1 is stored as `ma_run` (without the 1), runs 2 and 3 as `ma_run2`, `ma_run3`; Gemini SA
 runs `hard_run1..3`, SA-sameFiles `same_ma_run1..3`; gpt-oss on the 51 bugs `gptoss_sa_run1`, `gptoss_ma_run1`; mixed
@@ -284,7 +313,7 @@ team `mixed_ma_run1`; critic replay `critic_replay_gpt_oss_120b`; 100-bug replic
 Results will not be identical (temperature 1.0, model updates), which is why main configurations were run 3 times.
 All analyses can be repeated **without any model calls** from `data/raw_outputs.zip`,
 `data/raw_outputs_extension.zip` and `data/raw_outputs_fixr2.zip`: unzip all three into `MyDrive/thesis/` together
-with the CSV files in `data/`, then run Cell 1 and the analysis cells (15, 18, 34, 35, 41-44, 46-48).
+with the CSV files in `data/`, then run Cell 1 and the analysis cells (15, 18, 34, 35, 41-44, 46-50).
 
 ## Citation
 

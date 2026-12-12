@@ -21,7 +21,7 @@ import csv, gzip, json, os, re, time, copy
 from collections import defaultdict, OrderedDict
 import javalang
 
-DRY_RUN = False                      # True: only count and estimate the cost (no model calls, nothing written)
+DRY_RUN = True                       # True: only count and estimate the cost (no model calls, nothing written)
 BUDGET_EUR = 15.0                   # cap on the list-price estimate of all calls of this cell, checked before EVERY call
 GROUPS_TO_RUN = ['gemini_main', 'gptoss_replication', 'gptoss_51', 'mixed_51', 'critic_replay']   # in this order
 
