@@ -78,7 +78,7 @@ OpenAI's open-weight `gpt-oss-120b`, including a replication on 100 new bugs who
 | gpt-oss team coop / debate, 100 new bugs | 100 | 3 | 43.0% / 41.0% | 64.0% / 59.3% | 0.515 / 0.480 |
 
 All MA-debate rows use the corrected debate round 2. Top-1 = mean over runs. MRR of Gemini MA-coop is 0.594 when
-duplicate methods are removed from each list first (rule of Tables 4.13 and 4.15 of the thesis); the table above
+duplicate methods are removed from each list first (rule of Tables 4.14 and 4.16 of the thesis); the table above
 scores the lists as returned (Table 4.5).
 
 Full statistics: [`results/analysis_report.md`](results/analysis_report.md) (Gemini main study),
@@ -88,6 +88,10 @@ Full statistics: [`results/analysis_report.md`](results/analysis_report.md) (Gem
 [`results/advisor_checks/`](results/advisor_checks/) (corrected debate, matching check, file recall, cost per stage;
 Cells 40-51). Reports written before the correction (for example `cross_model_cell34.md`, `replication_cell35.md`)
 contain the ORIGINAL debate numbers; they are kept for reference.
+Table numbers inside the reports in `results/advisor_checks/` follow the thesis draft at the time each report
+was written. A table was later added to Chapter 4, so some later tables are numbered one higher in the final thesis
+(for example, Tables 4.13 and 4.15 of those reports are Tables 4.14 and 4.16 of the thesis). The heading of each
+report section says what the table contains.
 
 ![Single agent and team before and after the debate](results/figures/fig_4_8_before_after_debate_fixed.png)
 ![Where bugs are lost, three teams](results/figures/fig_4_7_stages_three_teams_fixed.png)
