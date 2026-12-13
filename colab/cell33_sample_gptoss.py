@@ -655,6 +655,11 @@ def run_bug(project, bug_id):
     state['ranking_coop'] = [{'file': r.get('file', ''), 'method': r.get('method', '')} for r in ranking]
 
     # 6: adversarial debate
+    # NOTE (added 13 Dec 2026, comment only - the code below is unchanged and kept for traceability):
+    # this is the ORIGINAL debate loop. In round 2 the Critic receives `verdicts` from before the debate, not the
+    # Verifier's round-1 replies, so the ranking and the verdicts it sees can disagree. This was corrected in
+    # cell45_fix_debate_round2.py, which re-ran round 2 from the stored states; all MA-debate results in the thesis
+    # use the corrected round 2 (MA_states_<run>_fixr2). Do not use this loop for new runs without that correction.
     for rnd in range(1, MAX_DEBATE_ROUNDS + 1):
         crit = agent(f'critic_r{rnd}', p_critic(inp, json.loads(short(ranking)), verdicts, outline,
                                                 tools.bodies(ranking, files)))

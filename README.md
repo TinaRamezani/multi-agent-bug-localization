@@ -10,7 +10,7 @@ Hypothesis Formulator, Verifier and an Adversarial Critic that debates with the 
 The main study uses `gemini-3.5-flash`; all key comparisons were repeated with a second model family,
 OpenAI's open-weight `gpt-oss-120b`, including a replication on 100 new bugs whose sample was fixed before any run.
 
-> **Version note (11 December 2026).** After the advisor's review, one implementation error was corrected
+> **Version note (11 December 2026; last update 13 December 2026).** After the advisor's review, one implementation error was corrected
 > (debate round 2, see [Corrections after the advisor's review](#corrections-after-the-advisors-review)) and several
 > extra checks were added (Cells 40-52). All numbers below are the corrected ones and match the final thesis.
 > The original result files are kept unchanged next to the corrected ones.
@@ -344,7 +344,7 @@ inputs, predictions and answer keys unchanged. All other numbers are recomputed 
 
 > T. Ramezani. *Coordinated Multi-Agent Reasoning with Large Language Models for Automated Bug Localization.*
 > M.Sc. thesis, Istinye University, Istanbul, 2026. Code and data: this repository, final version of
-> 11 December 2026 (commit given in reference [18] of the thesis).
+> 13 December 2026 (commit given in reference [18] of the thesis).
 
 ## License
 
