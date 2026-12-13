@@ -331,7 +331,7 @@ team `mixed_ma_run1`; critic replay `critic_replay_gpt_oss_120b`; 100-bug replic
 Results will not be identical (temperature 1.0, model updates), which is why main configurations were run 3 times.
 All analyses can be repeated **without any model calls** from `data/raw_outputs.zip`,
 `data/raw_outputs_extension.zip` and `data/raw_outputs_fixr2.zip`: unzip all three into `MyDrive/thesis/` together
-with the CSV files in `data/`, then run Cell 1 and the analysis cells (15, 18, 34, 35, 41-44, 46-51).
+with the CSV files in `data/`, then run Cell 1 and the analysis cells (15, 18, 34, 35, 41-44, 46-52).
 **Exception:** the checks that read the buggy source code (method identity and existence in Cells 44, 46, 49 and
 50; Ochiai in Cell 21) need the per-bug source snapshots (`snapshots/<Project>_<id>.json.gz`), which are not in the
 three zips because of their size. Generate them in a separate, clean preparation directory **before** importing the
